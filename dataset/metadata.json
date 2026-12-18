@@ -1,0 +1,123 @@
+{
+  "dataset_title": "Synthetic EV Battery Digital Product Passport (DPP) Dataset",
+  "version": "1.0.0",
+  "generated_at": "2026-12-12T20:45:00Z",
+  "seed": 42,
+  "reference_lecture": "MC1 \u2013 Introduction to Digital Circular Economy (Week 10)",
+  "volume_summary": {
+    "total_batteries": 500,
+    "total_raw_material_batches": 87,
+    "total_telemetry_rows": 10436,
+    "total_live_stream_rows": 960,
+    "total_ledger_events": 4411,
+    "total_technician_reports": 310,
+    "total_recycling_records": 105,
+    "real_world_scale_note": "In production, 500 EVs logging 60-second BMS telemetry generate ~262.8 million rows per year (~35 GB/year uncompressed)."
+  },
+  "datasets": [
+    {
+      "dataset_name": "EU DPP Registry Index",
+      "file": "eu_dpp_registry.json",
+      "variety_type": "Semi-structured (JSON)",
+      "data_source": "European Commission DPP Indexing Service (simulated)",
+      "date_collected": "12 December 2026",
+      "measurement_frequency": "Event-driven (on registration / status update)",
+      "measurement_units": "URI, ISO-8601 dates",
+      "record_count": 500
+    },
+    {
+      "dataset_name": "Manufacturer A & B Product Passports",
+      "files": [
+        "nodes/manufacturer_a_dpps.json",
+        "nodes/manufacturer_b_dpps.json"
+      ],
+      "variety_type": "Semi-structured (JSON)",
+      "data_source": "Self-hosted manufacturer nodes (EuroCell Mobility, NordicVolt)",
+      "date_collected": "12 December 2026",
+      "measurement_frequency": "Per unit produced + lifecycle updates",
+      "measurement_units": "kWh, kg, kg CO2e, % SoH",
+      "record_count": 500
+    },
+    {
+      "dataset_name": "Service Provider C Assessments & Circular Outcomes",
+      "file": "nodes/service_provider_c_assessments.json",
+      "variety_type": "Semi-structured (JSON)",
+      "data_source": "CircularDiag & Recovery Hub",
+      "date_collected": "12 December 2026",
+      "measurement_frequency": "At collection, repair, second-life, and recycling milestones",
+      "measurement_units": "% SoH, EUR, kg recovered metals",
+      "record_count": 310
+    },
+    {
+      "dataset_name": "Battery Fleet Summary, Raw Materials & Recycling Yields",
+      "files": [
+        "structured/batteries_summary.csv",
+        "structured/raw_materials.csv",
+        "structured/recycling_yields.csv"
+      ],
+      "variety_type": "Structured (CSV tables)",
+      "data_source": "Integrated DPP registry and material traceability records",
+      "date_collected": "12 December 2026",
+      "measurement_frequency": "Batch snapshots",
+      "measurement_units": "kg, kWh, %, EUR, kg CO2e",
+      "record_count": 692
+    },
+    {
+      "dataset_name": "Battery Temperature & BMS Telemetry Measurements",
+      "file": "streams/bms_telemetry.csv",
+      "variety_type": "Structured Time-Series (CSV)",
+      "data_source": "Battery Management System (BMS)",
+      "date_collected": "12 December 2026",
+      "measurement_frequency": "Monthly lifecycle snapshots (historical fleet)",
+      "measurement_units": "Degrees Celsius, % SoH, % SoC, mOhm, cycles",
+      "record_count": 10436,
+      "known_veracity_issues": [
+        "SENSOR_OUTLIER_TEMP",
+        "MISSING_SOH",
+        "IMPOSSIBLE_SOH",
+        "NEGATIVE_CYCLES",
+        "DUPLICATE_RECORD"
+      ]
+    },
+    {
+      "dataset_name": "High-Frequency Live BMS Telemetry Stream",
+      "file": "streams/live_stream_sample.json",
+      "variety_type": "Velocity Stream (JSON)",
+      "data_source": "Battery Management System (8 active EVs)",
+      "date_collected": "12 December 2026",
+      "measurement_frequency": "Every 60 seconds",
+      "measurement_units": "Degrees Celsius, Volts, % SoC, % SoH",
+      "record_count": 960
+    },
+    {
+      "dataset_name": "Technician Inspection Reports",
+      "files": [
+        "unstructured/technician_reports.json",
+        "unstructured/technician_reports.txt"
+      ],
+      "variety_type": "Unstructured (Free Text)",
+      "data_source": "Rotterdam Assessment Facility Technicians",
+      "date_collected": "12 December 2026",
+      "measurement_frequency": "Per assessed battery",
+      "measurement_units": "Natural language text",
+      "record_count": 310
+    },
+    {
+      "dataset_name": "Immutable Lifecycle Event Ledger",
+      "file": "ledger/event_ledger.jsonl",
+      "variety_type": "Append-only Log (JSONL)",
+      "data_source": "Distributed DPP network participants",
+      "date_collected": "12 December 2026",
+      "measurement_frequency": "Every lifecycle event (SHA-256 hash chained)",
+      "measurement_units": "UTC timestamps, SHA-256 hashes",
+      "record_count": 4411
+    }
+  ],
+  "embedded_teaching_signals": {
+    "diagnostic_root_cause_1": "NordicVolt production batch NV-2024-B2 (Skelleftea-B2) has elevated Module 4 temperature and isolated Module 4 degradation.",
+    "diagnostic_root_cause_2": "High fast-charge ratio (>0.60) and elevated operating temperature accelerate pack SoH loss; LFP ages slower than NMC-811.",
+    "veracity_greenwashing": "Supplier EcoClaim Metals (SUP-ECOCLAIM) reports 92% recycled cobalt and low CO2e, conflicting with verified assay (12-22%) and invalid certificate checksums.",
+    "immutability_corrections": "Roughly 6% of batteries include append-only CORRECTION events superseding earlier carbon footprint entries without deleting history.",
+    "closed_material_loop": "Recycled 2022-2023 batteries generate RM-REC-* batches in recycling_yields.csv that re-enter raw_materials.csv and 2025-2026 battery DPPs."
+  }
+}

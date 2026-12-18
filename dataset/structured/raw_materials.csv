@@ -1,0 +1,88 @@
+batch_id,source_type,supplier_id,supplier_name,origin_country,material,mass_kg,claimed_recycled_share,verified_recycled_share,co2e_kg_per_kg_material,certificate_id,certificate_checksum_valid,source_recycling_id,created_date,veracity_status
+RM-PRI-001,primary,SUP-GREENLOOP,GreenLoop Refine,Belgium,Mixed Cathode (Recycled),5103.3,0.82,0.83,3.04,CERT-EU-2022-42098,True,,2022-07-22,OK
+RM-PRI-002,primary,SUP-ECOCLAIM,EcoClaim Metals,Unknown,Cobalt,2433.1,0.92,0.123,2.18,CERT-FRAUD-2022-4582,False,,2022-11-26,SUSPECTED_GREENWASHING
+RM-PRI-003,primary,SUP-GREENLOOP,GreenLoop Refine,Belgium,Mixed Cathode (Recycled),5807.3,0.82,0.809,3.11,CERT-EU-2024-87236,True,,2024-10-07,OK
+RM-PRI-004,primary,SUP-ANDES-LI,AndesLithium SA,Chile,Lithium,5246.5,0.08,0.074,5.88,CERT-EU-2024-30379,True,,2024-10-13,OK
+RM-PRI-005,primary,SUP-NORDIC-NI,NordicMine AB,Finland,Nickel,1430.3,0.14,0.154,5.37,CERT-EU-2024-89131,True,,2024-06-05,OK
+RM-PRI-006,primary,SUP-ANDES-LI,AndesLithium SA,Chile,Lithium,4478.2,0.08,0.063,6.49,CERT-EU-2024-48427,True,,2024-07-15,OK
+RM-PRI-007,primary,SUP-GREENLOOP,GreenLoop Refine,Belgium,Mixed Cathode (Recycled),6421.7,0.82,0.802,3.18,CERT-EU-2022-39871,True,,2022-10-21,OK
+RM-PRI-008,primary,SUP-ECOCLAIM,EcoClaim Metals,Unknown,Cobalt,3162.0,0.92,0.203,1.87,CERT-FRAUD-2024-3664,False,,2024-07-18,SUSPECTED_GREENWASHING
+RM-PRI-009,primary,SUP-NORDIC-NI,NordicMine AB,Finland,Nickel,2497.5,0.14,0.144,5.37,CERT-EU-2022-32431,True,,2022-10-25,OK
+RM-PRI-010,primary,SUP-NORDIC-NI,NordicMine AB,Finland,Nickel,1370.1,0.14,0.147,5.25,CERT-EU-2023-17331,True,,2023-08-24,OK
+RM-PRI-011,primary,SUP-NORDIC-NI,NordicMine AB,Finland,Nickel,2867.8,0.14,0.157,5.52,CERT-EU-2023-84341,True,,2023-08-07,OK
+RM-PRI-012,primary,SUP-KATANGA-CO,KatangaMinerals,DR Congo,Cobalt,4175.3,0.06,0.046,9.61,CERT-EU-2024-28301,True,,2024-12-26,OK
+RM-PRI-013,primary,SUP-GREENLOOP,GreenLoop Refine,Belgium,Mixed Cathode (Recycled),1681.8,0.82,0.814,2.54,CERT-EU-2024-28131,True,,2024-08-26,OK
+RM-PRI-014,primary,SUP-ANDES-LI,AndesLithium SA,Chile,Lithium,3239.3,0.08,0.092,6.28,CERT-EU-2023-65333,True,,2023-04-24,OK
+RM-PRI-015,primary,SUP-KATANGA-CO,KatangaMinerals,DR Congo,Cobalt,1807.1,0.06,0.079,10.11,CERT-EU-2023-11504,True,,2023-10-28,OK
+RM-PRI-016,primary,SUP-SINO-GR,SinoGraphite Co,China,Graphite,1217.2,0.05,0.034,7.28,CERT-EU-2024-66985,True,,2024-04-27,OK
+RM-PRI-017,primary,SUP-SINO-GR,SinoGraphite Co,China,Graphite,5813.7,0.05,0.06,6.94,CERT-EU-2025-76542,True,,2025-03-22,OK
+RM-PRI-018,primary,SUP-GREENLOOP,GreenLoop Refine,Belgium,Mixed Cathode (Recycled),5326.7,0.82,0.806,2.92,CERT-EU-2023-31174,True,,2023-07-13,OK
+RM-PRI-019,primary,SUP-ANDES-LI,AndesLithium SA,Chile,Lithium,5857.2,0.08,0.08,6.47,CERT-EU-2024-24662,True,,2024-03-25,OK
+RM-PRI-020,primary,SUP-NORDIC-NI,NordicMine AB,Finland,Nickel,1654.0,0.14,0.13,5.39,CERT-EU-2022-84364,True,,2022-09-27,OK
+RM-PRI-021,primary,SUP-ANDES-LI,AndesLithium SA,Chile,Lithium,6218.3,0.08,0.091,5.93,CERT-EU-2025-26828,True,,2025-05-26,OK
+RM-PRI-022,primary,SUP-KATANGA-CO,KatangaMinerals,DR Congo,Cobalt,4856.3,0.06,0.079,9.97,CERT-EU-2024-80686,True,,2024-10-14,OK
+RM-PRI-023,primary,SUP-KATANGA-CO,KatangaMinerals,DR Congo,Cobalt,2513.9,0.06,0.058,9.45,CERT-EU-2024-77839,True,,2024-07-04,OK
+RM-PRI-024,primary,SUP-ANDES-LI,AndesLithium SA,,Lithium,4544.8,0.08,0.084,5.98,CERT-EU-2023-10942,True,,2023-09-15,MISSING_ORIGIN
+RM-PRI-025,primary,SUP-ECOCLAIM,EcoClaim Metals,Unknown,Cobalt,2335.5,0.92,0.148,1.81,CERT-FRAUD-2024-8953,False,,2024-04-07,SUSPECTED_GREENWASHING
+RM-PRI-026,primary,SUP-ECOCLAIM,EcoClaim Metals,Unknown,Cobalt,1699.9,0.92,0.201,2.23,CERT-FRAUD-2025-4119,False,,2025-01-24,SUSPECTED_GREENWASHING
+RM-PRI-027,primary,SUP-NORDIC-NI,NordicMine AB,Finland,Nickel,6416.1,0.14,0.139,5.08,CERT-EU-2024-17100,True,,2024-09-19,OK
+RM-PRI-028,primary,SUP-KATANGA-CO,KatangaMinerals,DR Congo,Cobalt,2208.1,0.06,0.072,9.76,CERT-EU-2024-24322,True,,2024-04-25,OK
+RM-PRI-029,primary,SUP-KATANGA-CO,KatangaMinerals,DR Congo,Cobalt,5765.2,0.06,0.059,9.84,CERT-EU-2023-19880,True,,2023-12-23,OK
+RM-PRI-030,primary,SUP-ANDES-LI,AndesLithium SA,Chile,Lithium,3773.9,0.08,0.099,5.97,CERT-EU-2022-40982,True,,2022-07-01,OK
+RM-PRI-031,primary,SUP-KATANGA-CO,KatangaMinerals,DR Congo,Cobalt,2605.6,0.06,0.047,10.03,CERT-EU-2022-10282,True,,2022-09-29,OK
+RM-PRI-032,primary,SUP-KATANGA-CO,KatangaMinerals,DR Congo,Cobalt,3779.4,0.06,0.068,9.55,CERT-EU-2024-82845,True,,2024-10-14,OK
+RM-PRI-033,primary,SUP-NORDIC-NI,NordicMine AB,,Nickel,2862.1,0.14,0.143,5.04,CERT-EU-2022-81066,True,,2022-09-28,MISSING_ORIGIN
+RM-PRI-034,primary,SUP-KATANGA-CO,KatangaMinerals,,Cobalt,2184.9,0.06,0.046,9.88,CERT-EU-2025-76562,True,,2025-05-23,MISSING_ORIGIN
+RM-PRI-035,primary,SUP-GREENLOOP,GreenLoop Refine,Belgium,Mixed Cathode (Recycled),4351.0,0.82,0.816,3.0,CERT-EU-2023-84668,True,,2023-09-25,OK
+RM-PRI-036,primary,SUP-KATANGA-CO,KatangaMinerals,DR Congo,Cobalt,4995.8,0.06,0.053,9.59,CERT-EU-2025-44179,True,,2025-05-06,OK
+RM-PRI-037,primary,SUP-KATANGA-CO,KatangaMinerals,,Cobalt,4492.1,0.06,0.058,9.85,CERT-EU-2024-19508,True,,2024-02-05,MISSING_ORIGIN
+RM-PRI-038,primary,SUP-ANDES-LI,AndesLithium SA,Chile,Lithium,5868.6,0.08,0.08,6.5,CERT-EU-2023-27361,True,,2023-08-11,OK
+RM-PRI-039,primary,SUP-NORDIC-NI,NordicMine AB,Finland,Nickel,4441.9,0.14,0.138,5.79,CERT-EU-2023-81200,True,,2023-04-20,OK
+RM-PRI-040,primary,SUP-GREENLOOP,GreenLoop Refine,Belgium,Mixed Cathode (Recycled),4716.0,0.82,0.827,3.25,CERT-EU-2022-82692,True,,2022-06-17,OK
+RM-PRI-041,primary,SUP-ANDES-LI,AndesLithium SA,Chile,Lithium,2693.3,0.08,0.096,5.97,CERT-EU-2023-82512,True,,2023-01-23,OK
+RM-PRI-042,primary,SUP-NORDIC-NI,NordicMine AB,Finland,Nickel,5684.3,0.14,0.14,5.07,CERT-EU-2023-42914,True,,2023-11-23,OK
+RM-PRI-043,primary,SUP-KATANGA-CO,KatangaMinerals,DR Congo,Cobalt,4576.7,0.06,0.042,9.61,CERT-EU-2023-53719,True,,2023-12-19,OK
+RM-PRI-044,primary,SUP-SINO-GR,SinoGraphite Co,,Graphite,5880.5,0.05,0.052,7.42,CERT-EU-2024-24663,True,,2024-10-23,MISSING_ORIGIN
+RM-PRI-045,primary,SUP-GREENLOOP,GreenLoop Refine,Belgium,Mixed Cathode (Recycled),1421.7,0.82,0.823,2.79,CERT-EU-2024-29410,True,,2024-06-26,OK
+RM-PRI-046,primary,SUP-ECOCLAIM,EcoClaim Metals,Unknown,Cobalt,3074.5,0.92,0.188,2.15,CERT-FRAUD-2022-2684,False,,2022-08-21,SUSPECTED_GREENWASHING
+RM-PRI-047,primary,SUP-ECOCLAIM,EcoClaim Metals,Unknown,Cobalt,5871.5,0.92,0.206,1.72,CERT-FRAUD-2023-3900,False,,2023-04-13,SUSPECTED_GREENWASHING
+RM-PRI-048,primary,SUP-SINO-GR,SinoGraphite Co,China,Graphite,5779.5,0.05,0.061,7.35,CERT-EU-2024-63964,True,,2024-04-11,OK
+RM-PRI-049,primary,SUP-NORDIC-NI,NordicMine AB,Finland,Nickel,2378.9,0.14,0.135,5.65,CERT-EU-2023-15075,True,,2023-01-08,OK
+RM-PRI-050,primary,SUP-KATANGA-CO,KatangaMinerals,DR Congo,Cobalt,4698.2,0.06,0.073,9.72,CERT-EU-2024-39831,True,,2024-02-16,OK
+RM-PRI-051,primary,SUP-NORDIC-NI,NordicMine AB,Finland,Nickel,3899.9,0.14,0.159,5.54,CERT-EU-2022-46585,True,,2022-10-21,OK
+RM-PRI-052,primary,SUP-SINO-GR,SinoGraphite Co,China,Graphite,2584.4,0.05,0.068,7.16,CERT-EU-2024-25118,True,,2024-04-09,OK
+RM-PRI-053,primary,SUP-ECOCLAIM,EcoClaim Metals,Unknown,Cobalt,3512.9,0.92,0.155,2.49,CERT-FRAUD-2022-6139,False,,2022-08-18,SUSPECTED_GREENWASHING
+RM-PRI-054,primary,SUP-ANDES-LI,AndesLithium SA,,Lithium,6105.5,0.08,0.07,6.23,CERT-EU-2023-67154,True,,2023-06-25,MISSING_ORIGIN
+RM-PRI-055,primary,SUP-SINO-GR,SinoGraphite Co,China,Graphite,6080.1,0.05,0.045,7.2,CERT-EU-2023-19171,True,,2023-07-09,OK
+RM-PRI-056,primary,SUP-GREENLOOP,GreenLoop Refine,Belgium,Mixed Cathode (Recycled),4734.5,0.82,0.829,2.76,CERT-EU-2023-49363,True,,2023-02-11,OK
+RM-PRI-057,primary,SUP-SINO-GR,SinoGraphite Co,China,Graphite,4789.8,0.05,0.038,7.42,CERT-EU-2023-97153,True,,2023-02-16,OK
+RM-PRI-058,primary,SUP-GREENLOOP,GreenLoop Refine,Belgium,Mixed Cathode (Recycled),2314.0,0.82,0.816,3.13,CERT-EU-2024-10053,True,,2024-02-07,OK
+RM-PRI-059,primary,SUP-GREENLOOP,GreenLoop Refine,Belgium,Mixed Cathode (Recycled),3909.2,0.82,0.819,3.13,CERT-EU-2024-67954,True,,2024-03-21,OK
+RM-PRI-060,primary,SUP-ECOCLAIM,EcoClaim Metals,Unknown,Cobalt,1695.0,0.92,0.172,2.46,CERT-FRAUD-2023-6491,False,,2023-05-14,SUSPECTED_GREENWASHING
+RM-REC-001,recovered,SUP-DUISBURG-REC,CircularDiag Recovery (Duisburg),Germany,Recovered Black Mass (Li/Co/Ni/Mn),364.7,1.0,1.0,2.44,CERT-EU-REC-2024-0001,True,REC-2024-0001,2024-09-17,OK
+RM-REC-002,recovered,SUP-DUISBURG-REC,CircularDiag Recovery (Duisburg),Germany,Recovered Black Mass (Li/Co/Ni/Mn),221.4,1.0,1.0,2.47,CERT-EU-REC-2024-0002,True,REC-2024-0005,2024-08-08,OK
+RM-REC-003,recovered,SUP-DUISBURG-REC,CircularDiag Recovery (Duisburg),Germany,Recovered Black Mass (Li/Co/Ni/Mn),25.8,1.0,1.0,2.65,CERT-EU-REC-2024-0003,True,REC-2024-0009,2024-08-31,OK
+RM-REC-004,recovered,SUP-DUISBURG-REC,CircularDiag Recovery (Duisburg),Germany,Recovered Black Mass (Li/Co/Ni/Mn),45.5,1.0,1.0,2.24,CERT-EU-REC-2024-0004,True,REC-2024-0013,2024-10-20,OK
+RM-REC-005,recovered,SUP-DUISBURG-REC,CircularDiag Recovery (Duisburg),Germany,Recovered Black Mass (Li/Co/Ni/Mn),318.7,1.0,1.0,2.21,CERT-EU-REC-2025-0005,True,REC-2025-0017,2025-02-02,OK
+RM-REC-006,recovered,SUP-DUISBURG-REC,CircularDiag Recovery (Duisburg),Germany,Recovered Black Mass (Li/Co/Ni/Mn),27.0,1.0,1.0,2.43,CERT-EU-REC-2025-0006,True,REC-2025-0021,2025-11-02,OK
+RM-REC-007,recovered,SUP-DUISBURG-REC,CircularDiag Recovery (Duisburg),Germany,Recovered Black Mass (Li/Co/Ni/Mn),315.0,1.0,1.0,2.51,CERT-EU-REC-2024-0007,True,REC-2024-0025,2024-08-05,OK
+RM-REC-008,recovered,SUP-DUISBURG-REC,CircularDiag Recovery (Duisburg),Germany,Recovered Black Mass (Li/Co/Ni/Mn),296.4,1.0,1.0,2.2,CERT-EU-REC-2024-0008,True,REC-2024-0029,2024-09-15,OK
+RM-REC-009,recovered,SUP-DUISBURG-REC,CircularDiag Recovery (Duisburg),Germany,Recovered Black Mass (Li/Co/Ni/Mn),43.5,1.0,1.0,2.38,CERT-EU-REC-2025-0009,True,REC-2025-0033,2025-11-29,OK
+RM-REC-010,recovered,SUP-DUISBURG-REC,CircularDiag Recovery (Duisburg),Germany,Recovered Black Mass (Li/Co/Ni/Mn),336.2,1.0,1.0,2.38,CERT-EU-REC-2024-0010,True,REC-2024-0037,2024-10-11,OK
+RM-REC-011,recovered,SUP-DUISBURG-REC,CircularDiag Recovery (Duisburg),Germany,Recovered Black Mass (Li/Co/Ni/Mn),311.0,1.0,1.0,2.18,CERT-EU-REC-2024-0011,True,REC-2024-0041,2024-11-04,OK
+RM-REC-012,recovered,SUP-DUISBURG-REC,CircularDiag Recovery (Duisburg),Germany,Recovered Black Mass (Li/Co/Ni/Mn),361.3,1.0,1.0,2.3,CERT-EU-REC-2024-0012,True,REC-2024-0045,2024-12-08,OK
+RM-REC-013,recovered,SUP-DUISBURG-REC,CircularDiag Recovery (Duisburg),Germany,Recovered Black Mass (Li/Co/Ni/Mn),341.5,1.0,1.0,2.47,CERT-EU-REC-2025-0013,True,REC-2025-0049,2025-09-08,OK
+RM-REC-014,recovered,SUP-DUISBURG-REC,CircularDiag Recovery (Duisburg),Germany,Recovered Black Mass (Li/Co/Ni/Mn),315.8,1.0,1.0,2.62,CERT-EU-REC-2025-0014,True,REC-2025-0053,2025-07-27,OK
+RM-REC-015,recovered,SUP-DUISBURG-REC,CircularDiag Recovery (Duisburg),Germany,Recovered Black Mass (Li/Co/Ni/Mn),219.2,1.0,1.0,2.7,CERT-EU-REC-2025-0015,True,REC-2025-0057,2025-09-18,OK
+RM-REC-016,recovered,SUP-DUISBURG-REC,CircularDiag Recovery (Duisburg),Germany,Recovered Black Mass (Li/Co/Ni/Mn),307.5,1.0,1.0,2.58,CERT-EU-REC-2026-0016,True,REC-2026-0061,2026-02-07,OK
+RM-REC-017,recovered,SUP-DUISBURG-REC,CircularDiag Recovery (Duisburg),Germany,Recovered Black Mass (Li/Co/Ni/Mn),312.4,1.0,1.0,2.24,CERT-EU-REC-2025-0017,True,REC-2025-0065,2025-10-07,OK
+RM-REC-018,recovered,SUP-DUISBURG-REC,CircularDiag Recovery (Duisburg),Germany,Recovered Black Mass (Li/Co/Ni/Mn),328.5,1.0,1.0,2.58,CERT-EU-REC-2026-0018,True,REC-2026-0069,2026-02-02,OK
+RM-REC-019,recovered,SUP-DUISBURG-REC,CircularDiag Recovery (Duisburg),Germany,Recovered Black Mass (Li/Co/Ni/Mn),36.0,1.0,1.0,2.23,CERT-EU-REC-2025-0019,True,REC-2025-0073,2025-09-07,OK
+RM-REC-020,recovered,SUP-DUISBURG-REC,CircularDiag Recovery (Duisburg),Germany,Recovered Black Mass (Li/Co/Ni/Mn),370.0,1.0,1.0,2.28,CERT-EU-REC-2025-0020,True,REC-2025-0077,2025-04-21,OK
+RM-REC-021,recovered,SUP-DUISBURG-REC,CircularDiag Recovery (Duisburg),Germany,Recovered Black Mass (Li/Co/Ni/Mn),243.9,1.0,1.0,2.51,CERT-EU-REC-2025-0021,True,REC-2025-0081,2025-09-18,OK
+RM-REC-022,recovered,SUP-DUISBURG-REC,CircularDiag Recovery (Duisburg),Germany,Recovered Black Mass (Li/Co/Ni/Mn),227.1,1.0,1.0,2.16,CERT-EU-REC-2026-0022,True,REC-2026-0085,2026-03-20,OK
+RM-REC-023,recovered,SUP-DUISBURG-REC,CircularDiag Recovery (Duisburg),Germany,Recovered Black Mass (Li/Co/Ni/Mn),31.0,1.0,1.0,2.49,CERT-EU-REC-2025-0023,True,REC-2025-0089,2025-06-12,OK
+RM-REC-024,recovered,SUP-DUISBURG-REC,CircularDiag Recovery (Duisburg),Germany,Recovered Black Mass (Li/Co/Ni/Mn),294.6,1.0,1.0,2.3,CERT-EU-REC-2026-0024,True,REC-2026-0093,2026-02-02,OK
+RM-REC-025,recovered,SUP-DUISBURG-REC,CircularDiag Recovery (Duisburg),Germany,Recovered Black Mass (Li/Co/Ni/Mn),27.3,1.0,1.0,2.53,CERT-EU-REC-2025-0025,True,REC-2025-0097,2025-06-24,OK
+RM-REC-026,recovered,SUP-DUISBURG-REC,CircularDiag Recovery (Duisburg),Germany,Recovered Black Mass (Li/Co/Ni/Mn),43.6,1.0,1.0,2.68,CERT-EU-REC-2026-0026,True,REC-2026-0101,2026-10-26,OK
+RM-REC-027,recovered,SUP-DUISBURG-REC,CircularDiag Recovery (Duisburg),Germany,Recovered Black Mass (Li/Co/Ni/Mn),296.4,1.0,1.0,2.2,CERT-EU-REC-2026-0027,True,REC-2026-0105,2026-09-08,OK

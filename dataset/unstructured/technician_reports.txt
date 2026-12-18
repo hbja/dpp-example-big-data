@@ -1,0 +1,930 @@
+=== TECH-2024-0001 | EU-DPP-EVB-2022-0001 | 2024-08-26 | ENG-128 ===
+End-of-life inspection (EU-DPP-EVB-2022-0001): Severe capacity loss across pack (SoH 53.8%, weakest module #5 at 48.8%). Elevated internal resistance and 3 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2024-0002 | EU-DPP-EVB-2022-0002 | 2024-07-19 | ENG-115 ===
+End-of-life inspection (EU-DPP-EVB-2022-0002): Severe capacity loss across pack (SoH 53.2%, weakest module #8 at 51.1%). Elevated internal resistance and 7 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2025-0003 | EU-DPP-EVB-2022-0003 | 2025-03-30 | ENG-107 ===
+End-of-life inspection (EU-DPP-EVB-2022-0003): Severe capacity loss across pack (SoH 62.5%, weakest module #1 at 58.3%). Elevated internal resistance and 5 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2024-0004 | EU-DPP-EVB-2022-0004 | 2024-07-17 | ENG-101 ===
+End-of-life inspection (EU-DPP-EVB-2022-0004): Severe capacity loss across pack (SoH 60.7%, weakest module #4 at 57.9%). Elevated internal resistance and 10 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2024-0005 | EU-DPP-EVB-2022-0005 | 2024-07-22 | ENG-119 ===
+Safety assessment (EU-DPP-EVB-2022-0005): Pack degraded to 56.9% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2025-0006 | EU-DPP-EVB-2022-0006 | 2025-04-23 | ENG-105 ===
+Safety assessment (EU-DPP-EVB-2022-0006): Pack degraded to 54.7% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2024-0007 | EU-DPP-EVB-2022-0007 | 2024-12-26 | ENG-106 ===
+Intake evaluation for EU-DPP-EVB-2022-0007: Uniform capacity fade across all 8 modules (pack SoH 75.7%, lowest module 74.2%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2024-0008 | EU-DPP-EVB-2022-0008 | 2024-09-11 | ENG-102 ===
+End-of-life inspection (EU-DPP-EVB-2022-0008): Severe capacity loss across pack (SoH 53.6%, weakest module #7 at 49.4%). Elevated internal resistance and 5 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2024-0009 | EU-DPP-EVB-2022-0009 | 2024-08-16 | ENG-108 ===
+Safety assessment (EU-DPP-EVB-2022-0009): Pack degraded to 59.3% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2024-0010 | EU-DPP-EVB-2022-0010 | 2024-12-28 | ENG-123 ===
+Intake evaluation for EU-DPP-EVB-2022-0010: Uniform capacity fade across all 8 modules (pack SoH 74.8%, lowest module 73.7%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2024-0011 | EU-DPP-EVB-2022-0011 | 2024-09-04 | ENG-105 ===
+Intake evaluation for EU-DPP-EVB-2022-0011: Uniform capacity fade across all 8 modules (pack SoH 75.7%, lowest module 73.8%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2024-0012 | EU-DPP-EVB-2022-0012 | 2024-10-18 | ENG-103 ===
+Safety assessment (EU-DPP-EVB-2022-0012): Pack degraded to 60.9% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2024-0013 | EU-DPP-EVB-2022-0013 | 2024-10-02 | ENG-117 ===
+Safety assessment (EU-DPP-EVB-2022-0013): Pack degraded to 49.8% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2024-0014 | EU-DPP-EVB-2022-0014 | 2024-11-15 | ENG-128 ===
+Safety assessment (EU-DPP-EVB-2022-0014): Pack degraded to 55.5% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2024-0015 | EU-DPP-EVB-2022-0015 | 2024-05-30 | ENG-114 ===
+End-of-life inspection (EU-DPP-EVB-2022-0015): Severe capacity loss across pack (SoH 48.9%, weakest module #3 at 46.0%). Elevated internal resistance and 3 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2024-0016 | EU-DPP-EVB-2022-0016 | 2024-09-04 | ENG-113 ===
+Intake evaluation for EU-DPP-EVB-2022-0016: Uniform capacity fade across all 8 modules (pack SoH 74.8%, lowest module 73.2%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2025-0017 | EU-DPP-EVB-2022-0017 | 2025-01-11 | ENG-106 ===
+End-of-life inspection (EU-DPP-EVB-2022-0017): Severe capacity loss across pack (SoH 58.8%, weakest module #6 at 55.0%). Elevated internal resistance and 9 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2024-0018 | EU-DPP-EVB-2022-0018 | 2024-10-20 | ENG-124 ===
+Intake evaluation for EU-DPP-EVB-2022-0018: Uniform capacity fade across all 8 modules (pack SoH 75.3%, lowest module 73.4%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2025-0019 | EU-DPP-EVB-2022-0019 | 2025-03-05 | ENG-109 ===
+End-of-life inspection (EU-DPP-EVB-2022-0019): Severe capacity loss across pack (SoH 54.8%, weakest module #3 at 52.3%). Elevated internal resistance and 6 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2024-0020 | EU-DPP-EVB-2022-0020 | 2024-11-23 | ENG-118 ===
+End-of-life inspection (EU-DPP-EVB-2022-0020): Severe capacity loss across pack (SoH 47.9%, weakest module #8 at 43.8%). Elevated internal resistance and 3 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2025-0021 | EU-DPP-EVB-2022-0021 | 2025-05-25 | ENG-114 ===
+Technician log (EU-DPP-EVB-2022-0021): Pack exhibits balanced aging at 69.5% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2024-0022 | EU-DPP-EVB-2022-0022 | 2024-10-02 | ENG-111 ===
+Technician log (EU-DPP-EVB-2022-0022): Pack exhibits balanced aging at 72.0% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2025-0023 | EU-DPP-EVB-2022-0023 | 2025-05-17 | ENG-111 ===
+End-of-life inspection (EU-DPP-EVB-2022-0023): Severe capacity loss across pack (SoH 61.3%, weakest module #3 at 59.0%). Elevated internal resistance and 3 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2024-0024 | EU-DPP-EVB-2022-0024 | 2024-10-18 | ENG-125 ===
+Technician log (EU-DPP-EVB-2022-0024): Pack exhibits balanced aging at 73.4% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2024-0025 | EU-DPP-EVB-2022-0025 | 2024-09-04 | ENG-119 ===
+Technician log (EU-DPP-EVB-2022-0025): Pack exhibits balanced aging at 77.6% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2025-0026 | EU-DPP-EVB-2022-0026 | 2025-03-09 | ENG-122 ===
+End-of-life inspection (EU-DPP-EVB-2022-0026): Severe capacity loss across pack (SoH 55.0%, weakest module #6 at 51.3%). Elevated internal resistance and 6 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2025-0027 | EU-DPP-EVB-2022-0027 | 2025-03-09 | ENG-122 ===
+Safety assessment (EU-DPP-EVB-2022-0027): Pack degraded to 59.9% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2024-0028 | EU-DPP-EVB-2022-0028 | 2024-07-21 | ENG-109 ===
+Safety assessment (EU-DPP-EVB-2022-0028): Pack degraded to 60.0% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2024-0029 | EU-DPP-EVB-2022-0029 | 2024-09-03 | ENG-126 ===
+Diagnostic bay report (EU-DPP-EVB-2022-0029): Pack SoH reads 75.1%, dragged down by isolated cell imbalance in Module 4 (67.2%). Remaining 7 modules are healthy (avg 87.4%). Recommend swapping Module 4 and returning pack to EV service.
+
+=== TECH-2025-0030 | EU-DPP-EVB-2022-0030 | 2025-01-20 | ENG-104 ===
+Intake evaluation for EU-DPP-EVB-2022-0030: Uniform capacity fade across all 8 modules (pack SoH 72.2%, lowest module 70.3%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2025-0031 | EU-DPP-EVB-2022-0031 | 2025-01-29 | ENG-125 ===
+End-of-life inspection (EU-DPP-EVB-2022-0031): Severe capacity loss across pack (SoH 50.2%, weakest module #4 at 47.3%). Elevated internal resistance and 5 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2025-0032 | EU-DPP-EVB-2022-0032 | 2025-01-12 | ENG-116 ===
+Safety assessment (EU-DPP-EVB-2022-0032): Pack degraded to 55.8% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2024-0033 | EU-DPP-EVB-2022-0033 | 2024-10-11 | ENG-126 ===
+Inspection for EU-DPP-EVB-2022-0033: Several battery modules show signs of degradation, concentrated heavily in Module 4 (SoH 61.4% vs. 89.7% across other modules). Cooling plate paste near slot 4 appears uneven. Module 4 may need replacement before the battery can be reused.
+
+=== TECH-2025-0034 | EU-DPP-EVB-2022-0034 | 2025-03-10 | ENG-110 ===
+Intake evaluation for EU-DPP-EVB-2022-0034: Uniform capacity fade across all 8 modules (pack SoH 77.1%, lowest module 75.3%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2024-0035 | EU-DPP-EVB-2022-0035 | 2024-04-25 | ENG-108 ===
+Inspection for EU-DPP-EVB-2022-0035: Several battery modules show signs of degradation, concentrated heavily in Module 4 (SoH 64.1% vs. 89.6% across other modules). Cooling plate paste near slot 4 appears uneven. Module 4 may need replacement before the battery can be reused.
+
+=== TECH-2024-0036 | EU-DPP-EVB-2022-0036 | 2024-12-24 | ENG-109 ===
+Technician log (EU-DPP-EVB-2022-0036): Pack exhibits balanced aging at 69.2% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2025-0037 | EU-DPP-EVB-2022-0037 | 2025-04-30 | ENG-116 ===
+Technician log (EU-DPP-EVB-2022-0037): Pack exhibits balanced aging at 77.4% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2024-0038 | EU-DPP-EVB-2022-0038 | 2024-06-10 | ENG-109 ===
+End-of-life inspection (EU-DPP-EVB-2022-0038): Severe capacity loss across pack (SoH 49.1%, weakest module #7 at 47.2%). Elevated internal resistance and 2 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2024-0039 | EU-DPP-EVB-2022-0039 | 2024-08-31 | ENG-121 ===
+Diagnostic bay report (EU-DPP-EVB-2022-0039): Pack SoH reads 76.4%, dragged down by isolated cell imbalance in Module 4 (68.5%). Remaining 7 modules are healthy (avg 88.7%). Recommend swapping Module 4 and returning pack to EV service.
+
+=== TECH-2024-0040 | EU-DPP-EVB-2022-0040 | 2024-08-26 | ENG-116 ===
+Safety assessment (EU-DPP-EVB-2022-0040): Pack degraded to 55.1% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2025-0041 | EU-DPP-EVB-2022-0041 | 2025-04-27 | ENG-115 ===
+Intake evaluation for EU-DPP-EVB-2022-0041: Uniform capacity fade across all 8 modules (pack SoH 78.5%, lowest module 75.3%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2024-0042 | EU-DPP-EVB-2022-0042 | 2024-09-20 | ENG-110 ===
+Safety assessment (EU-DPP-EVB-2022-0042): Pack degraded to 55.8% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2025-0043 | EU-DPP-EVB-2022-0043 | 2025-04-03 | ENG-109 ===
+Technician log (EU-DPP-EVB-2022-0043): Pack exhibits balanced aging at 70.1% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2024-0044 | EU-DPP-EVB-2022-0044 | 2024-02-02 | ENG-104 ===
+Assessment note (EU-DPP-EVB-2022-0044): Localized capacity drop detected in Module 2 (68.9%). Remaining modules average 91.5% with normal internal resistance. Module 2 replacement is economically viable for EV reuse.
+
+=== TECH-2025-0045 | EU-DPP-EVB-2022-0045 | 2025-05-19 | ENG-114 ===
+Safety assessment (EU-DPP-EVB-2022-0045): Pack degraded to 61.0% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2025-0046 | EU-DPP-EVB-2022-0046 | 2025-06-08 | ENG-121 ===
+Safety assessment (EU-DPP-EVB-2022-0046): Pack degraded to 59.5% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2024-0047 | EU-DPP-EVB-2022-0047 | 2024-08-16 | ENG-114 ===
+Intake evaluation for EU-DPP-EVB-2022-0047: Uniform capacity fade across all 8 modules (pack SoH 75.1%, lowest module 73.4%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2025-0048 | EU-DPP-EVB-2022-0048 | 2025-01-17 | ENG-112 ===
+Technician log (EU-DPP-EVB-2022-0048): Pack exhibits balanced aging at 76.9% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2024-0049 | EU-DPP-EVB-2022-0049 | 2024-10-10 | ENG-121 ===
+End-of-life inspection (EU-DPP-EVB-2022-0049): Severe capacity loss across pack (SoH 54.5%, weakest module #1 at 51.2%). Elevated internal resistance and 4 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2025-0050 | EU-DPP-EVB-2022-0050 | 2025-04-03 | ENG-110 ===
+Safety assessment (EU-DPP-EVB-2022-0050): Pack degraded to 60.2% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2024-0051 | EU-DPP-EVB-2022-0051 | 2024-12-22 | ENG-126 ===
+Assessment note (EU-DPP-EVB-2022-0051): Localized capacity drop detected in Module 2 (68.6%). Remaining modules average 92.3% with normal internal resistance. Module 2 replacement is economically viable for EV reuse.
+
+=== TECH-2025-0052 | EU-DPP-EVB-2022-0052 | 2025-07-10 | ENG-108 ===
+End-of-life inspection (EU-DPP-EVB-2022-0052): Severe capacity loss across pack (SoH 48.0%, weakest module #1 at 45.3%). Elevated internal resistance and 6 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2024-0053 | EU-DPP-EVB-2022-0053 | 2024-09-25 | ENG-107 ===
+Safety assessment (EU-DPP-EVB-2022-0053): Pack degraded to 57.6% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2024-0054 | EU-DPP-EVB-2022-0054 | 2024-12-15 | ENG-124 ===
+Intake evaluation for EU-DPP-EVB-2022-0054: Uniform capacity fade across all 8 modules (pack SoH 74.5%, lowest module 72.7%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2025-0055 | EU-DPP-EVB-2022-0055 | 2025-04-03 | ENG-126 ===
+End-of-life inspection (EU-DPP-EVB-2022-0055): Severe capacity loss across pack (SoH 58.4%, weakest module #1 at 54.2%). Elevated internal resistance and 6 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2025-0056 | EU-DPP-EVB-2022-0056 | 2025-06-07 | ENG-109 ===
+Intake evaluation for EU-DPP-EVB-2022-0056: Uniform capacity fade across all 8 modules (pack SoH 73.3%, lowest module 71.0%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2025-0057 | EU-DPP-EVB-2022-0057 | 2025-09-24 | ENG-103 ===
+Safety assessment (EU-DPP-EVB-2022-0057): Pack degraded to 61.6% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2024-0058 | EU-DPP-EVB-2022-0058 | 2024-10-17 | ENG-107 ===
+End-of-life inspection (EU-DPP-EVB-2022-0058): Severe capacity loss across pack (SoH 60.9%, weakest module #7 at 56.9%). Elevated internal resistance and 5 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2024-0059 | EU-DPP-EVB-2022-0059 | 2024-11-04 | ENG-105 ===
+End-of-life inspection (EU-DPP-EVB-2022-0059): Severe capacity loss across pack (SoH 50.6%, weakest module #7 at 48.2%). Elevated internal resistance and 6 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2024-0060 | EU-DPP-EVB-2022-0060 | 2024-06-11 | ENG-111 ===
+Diagnostic bay report (EU-DPP-EVB-2022-0060): Pack SoH reads 72.9%, dragged down by isolated cell imbalance in Module 4 (64.1%). Remaining 7 modules are healthy (avg 86.5%). Recommend swapping Module 4 and returning pack to EV service.
+
+=== TECH-2025-0061 | EU-DPP-EVB-2022-0061 | 2025-01-25 | ENG-103 ===
+End-of-life inspection (EU-DPP-EVB-2022-0061): Severe capacity loss across pack (SoH 63.4%, weakest module #3 at 58.1%). Elevated internal resistance and 6 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2025-0062 | EU-DPP-EVB-2023-0062 | 2025-06-02 | ENG-109 ===
+Technician log (EU-DPP-EVB-2023-0062): Pack exhibits balanced aging at 75.7% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2025-0063 | EU-DPP-EVB-2023-0063 | 2025-06-10 | ENG-103 ===
+Intake evaluation for EU-DPP-EVB-2023-0063: Uniform capacity fade across all 8 modules (pack SoH 73.7%, lowest module 72.6%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2025-0064 | EU-DPP-EVB-2023-0064 | 2025-02-08 | ENG-110 ===
+Technician log (EU-DPP-EVB-2023-0064): Pack exhibits balanced aging at 73.0% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2024-0065 | EU-DPP-EVB-2023-0065 | 2024-11-25 | ENG-110 ===
+End-of-life inspection (EU-DPP-EVB-2023-0065): Severe capacity loss across pack (SoH 60.6%, weakest module #3 at 55.9%). Elevated internal resistance and 6 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2024-0066 | EU-DPP-EVB-2023-0066 | 2024-12-23 | ENG-106 ===
+Intake evaluation for EU-DPP-EVB-2023-0066: Uniform capacity fade across all 8 modules (pack SoH 75.0%, lowest module 73.3%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2025-0067 | EU-DPP-EVB-2023-0067 | 2025-06-04 | ENG-111 ===
+Intake evaluation for EU-DPP-EVB-2023-0067: Uniform capacity fade across all 8 modules (pack SoH 77.2%, lowest module 75.1%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2025-0068 | EU-DPP-EVB-2023-0068 | 2025-05-22 | ENG-122 ===
+Assessment note (EU-DPP-EVB-2023-0068): Localized capacity drop detected in Module 7 (56.9%). Remaining modules average 86.4% with normal internal resistance. Module 7 replacement is economically viable for EV reuse.
+
+=== TECH-2025-0069 | EU-DPP-EVB-2023-0069 | 2025-08-25 | ENG-114 ===
+Intake evaluation for EU-DPP-EVB-2023-0069: Uniform capacity fade across all 8 modules (pack SoH 78.5%, lowest module 77.5%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2024-0070 | EU-DPP-EVB-2023-0070 | 2024-10-12 | ENG-114 ===
+Inspection for EU-DPP-EVB-2023-0070: Several battery modules show signs of degradation, concentrated heavily in Module 4 (SoH 62.6% vs. 86.0% across other modules). Cooling plate paste near slot 4 appears uneven. Module 4 may need replacement before the battery can be reused.
+
+=== TECH-2024-0071 | EU-DPP-EVB-2023-0071 | 2024-10-22 | ENG-121 ===
+Technician log (EU-DPP-EVB-2023-0071): Pack exhibits balanced aging at 74.2% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2024-0072 | EU-DPP-EVB-2023-0072 | 2024-10-13 | ENG-126 ===
+End-of-life inspection (EU-DPP-EVB-2023-0072): Severe capacity loss across pack (SoH 55.8%, weakest module #8 at 52.5%). Elevated internal resistance and 2 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2025-0073 | EU-DPP-EVB-2023-0073 | 2025-09-25 | ENG-118 ===
+Technician log (EU-DPP-EVB-2023-0073): Pack exhibits balanced aging at 74.4% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2025-0074 | EU-DPP-EVB-2023-0074 | 2025-04-01 | ENG-109 ===
+Technician log (EU-DPP-EVB-2023-0074): Pack exhibits balanced aging at 71.4% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2024-0075 | EU-DPP-EVB-2023-0075 | 2024-09-12 | ENG-122 ===
+Technician log (EU-DPP-EVB-2023-0075): Pack exhibits balanced aging at 73.0% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2024-0076 | EU-DPP-EVB-2023-0076 | 2024-05-07 | ENG-120 ===
+Assessment note (EU-DPP-EVB-2023-0076): Localized capacity drop detected in Module 5 (68.3%). Remaining modules average 89.7% with normal internal resistance. Module 5 replacement is economically viable for EV reuse.
+
+=== TECH-2024-0077 | EU-DPP-EVB-2023-0077 | 2024-09-30 | ENG-123 ===
+Diagnostic bay report (EU-DPP-EVB-2023-0077): Pack SoH reads 74.6%, dragged down by isolated cell imbalance in Module 4 (65.8%). Remaining 7 modules are healthy (avg 88.1%). Recommend swapping Module 4 and returning pack to EV service.
+
+=== TECH-2024-0078 | EU-DPP-EVB-2023-0078 | 2024-06-07 | ENG-128 ===
+Inspection for EU-DPP-EVB-2023-0078: Several battery modules show signs of degradation, concentrated heavily in Module 4 (SoH 61.3% vs. 90.2% across other modules). Cooling plate paste near slot 4 appears uneven. Module 4 may need replacement before the battery can be reused.
+
+=== TECH-2024-0079 | EU-DPP-EVB-2023-0079 | 2024-07-31 | ENG-110 ===
+Intake evaluation for EU-DPP-EVB-2023-0079: Uniform capacity fade across all 8 modules (pack SoH 74.7%, lowest module 73.7%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2025-0080 | EU-DPP-EVB-2023-0080 | 2025-08-29 | ENG-127 ===
+Safety assessment (EU-DPP-EVB-2023-0080): Pack degraded to 58.3% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2025-0081 | EU-DPP-EVB-2023-0081 | 2025-01-14 | ENG-114 ===
+Safety assessment (EU-DPP-EVB-2023-0081): Pack degraded to 48.7% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2025-0082 | EU-DPP-EVB-2023-0082 | 2025-06-24 | ENG-105 ===
+Technician log (EU-DPP-EVB-2023-0082): Pack exhibits balanced aging at 76.3% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2024-0083 | EU-DPP-EVB-2023-0083 | 2024-06-06 | ENG-114 ===
+Inspection for EU-DPP-EVB-2023-0083: Several battery modules show signs of degradation, concentrated heavily in Module 4 (SoH 63.4% vs. 87.0% across other modules). Cooling plate paste near slot 4 appears uneven. Module 4 may need replacement before the battery can be reused.
+
+=== TECH-2025-0084 | EU-DPP-EVB-2023-0084 | 2025-03-13 | ENG-110 ===
+Safety assessment (EU-DPP-EVB-2023-0084): Pack degraded to 54.2% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2025-0085 | EU-DPP-EVB-2023-0085 | 2025-07-12 | ENG-122 ===
+End-of-life inspection (EU-DPP-EVB-2023-0085): Severe capacity loss across pack (SoH 60.4%, weakest module #7 at 57.9%). Elevated internal resistance and 5 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2024-0086 | EU-DPP-EVB-2023-0086 | 2024-06-30 | ENG-117 ===
+Inspection for EU-DPP-EVB-2023-0086: Several battery modules show signs of degradation, concentrated heavily in Module 4 (SoH 59.4% vs. 92.2% across other modules). Cooling plate paste near slot 4 appears uneven. Module 4 may need replacement before the battery can be reused.
+
+=== TECH-2024-0087 | EU-DPP-EVB-2023-0087 | 2024-11-11 | ENG-113 ===
+Assessment note (EU-DPP-EVB-2023-0087): Localized capacity drop detected in Module 7 (59.7%). Remaining modules average 90.3% with normal internal resistance. Module 7 replacement is economically viable for EV reuse.
+
+=== TECH-2024-0088 | EU-DPP-EVB-2023-0088 | 2024-12-02 | ENG-119 ===
+End-of-life inspection (EU-DPP-EVB-2023-0088): Severe capacity loss across pack (SoH 61.2%, weakest module #7 at 57.2%). Elevated internal resistance and 6 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2025-0089 | EU-DPP-EVB-2023-0089 | 2025-11-04 | ENG-114 ===
+Technician log (EU-DPP-EVB-2023-0089): Pack exhibits balanced aging at 72.1% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2025-0090 | EU-DPP-EVB-2023-0090 | 2025-07-03 | ENG-102 ===
+Intake evaluation for EU-DPP-EVB-2023-0090: Uniform capacity fade across all 8 modules (pack SoH 74.2%, lowest module 72.1%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2024-0091 | EU-DPP-EVB-2023-0091 | 2024-04-01 | ENG-117 ===
+Diagnostic bay report (EU-DPP-EVB-2023-0091): Pack SoH reads 76.0%, dragged down by isolated cell imbalance in Module 4 (67.4%). Remaining 7 modules are healthy (avg 89.2%). Recommend swapping Module 4 and returning pack to EV service.
+
+=== TECH-2024-0092 | EU-DPP-EVB-2023-0092 | 2024-04-12 | ENG-105 ===
+Assessment note (EU-DPP-EVB-2023-0092): Localized capacity drop detected in Module 7 (58.3%). Remaining modules average 90.3% with normal internal resistance. Module 7 replacement is economically viable for EV reuse.
+
+=== TECH-2024-0093 | EU-DPP-EVB-2023-0093 | 2024-11-23 | ENG-112 ===
+Inspection for EU-DPP-EVB-2023-0093: Several battery modules show signs of degradation, concentrated heavily in Module 4 (SoH 62.5% vs. 92.2% across other modules). Cooling plate paste near slot 4 appears uneven. Module 4 may need replacement before the battery can be reused.
+
+=== TECH-2025-0094 | EU-DPP-EVB-2023-0094 | 2025-10-28 | ENG-123 ===
+Safety assessment (EU-DPP-EVB-2023-0094): Pack degraded to 60.3% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2025-0095 | EU-DPP-EVB-2023-0095 | 2025-09-07 | ENG-123 ===
+Safety assessment (EU-DPP-EVB-2023-0095): Pack degraded to 50.9% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2025-0096 | EU-DPP-EVB-2023-0096 | 2025-07-01 | ENG-109 ===
+End-of-life inspection (EU-DPP-EVB-2023-0096): Severe capacity loss across pack (SoH 61.9%, weakest module #1 at 57.5%). Elevated internal resistance and 4 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2024-0097 | EU-DPP-EVB-2023-0097 | 2024-11-05 | ENG-119 ===
+Inspection for EU-DPP-EVB-2023-0097: Several battery modules show signs of degradation, concentrated heavily in Module 4 (SoH 61.6% vs. 88.6% across other modules). Cooling plate paste near slot 4 appears uneven. Module 4 may need replacement before the battery can be reused.
+
+=== TECH-2025-0098 | EU-DPP-EVB-2023-0098 | 2025-06-29 | ENG-104 ===
+Safety assessment (EU-DPP-EVB-2023-0098): Pack degraded to 51.6% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2024-0099 | EU-DPP-EVB-2023-0099 | 2024-10-28 | ENG-117 ===
+Technician log (EU-DPP-EVB-2023-0099): Pack exhibits balanced aging at 70.8% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2024-0100 | EU-DPP-EVB-2023-0100 | 2024-08-24 | ENG-106 ===
+Diagnostic bay report (EU-DPP-EVB-2023-0100): Pack SoH reads 78.2%, dragged down by isolated cell imbalance in Module 4 (69.1%). Remaining 7 modules are healthy (avg 92.2%). Recommend swapping Module 4 and returning pack to EV service.
+
+=== TECH-2025-0101 | EU-DPP-EVB-2023-0101 | 2025-03-21 | ENG-109 ===
+Intake evaluation for EU-DPP-EVB-2023-0101: Uniform capacity fade across all 8 modules (pack SoH 74.5%, lowest module 72.3%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2024-0102 | EU-DPP-EVB-2023-0102 | 2024-05-09 | ENG-123 ===
+Diagnostic bay report (EU-DPP-EVB-2023-0102): Pack SoH reads 73.3%, dragged down by isolated cell imbalance in Module 4 (62.9%). Remaining 7 modules are healthy (avg 89.4%). Recommend swapping Module 4 and returning pack to EV service.
+
+=== TECH-2025-0103 | EU-DPP-EVB-2023-0103 | 2025-07-14 | ENG-103 ===
+Technician log (EU-DPP-EVB-2023-0103): Pack exhibits balanced aging at 76.6% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2025-0104 | EU-DPP-EVB-2023-0104 | 2025-04-26 | ENG-107 ===
+Safety assessment (EU-DPP-EVB-2023-0104): Pack degraded to 47.4% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2025-0105 | EU-DPP-EVB-2023-0105 | 2025-03-13 | ENG-111 ===
+Intake evaluation for EU-DPP-EVB-2023-0105: Uniform capacity fade across all 8 modules (pack SoH 74.3%, lowest module 72.6%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2025-0106 | EU-DPP-EVB-2023-0106 | 2025-03-15 | ENG-125 ===
+Diagnostic bay report (EU-DPP-EVB-2023-0106): Pack SoH reads 71.9%, dragged down by isolated cell imbalance in Module 4 (60.5%). Remaining 7 modules are healthy (avg 89.6%). Recommend swapping Module 4 and returning pack to EV service.
+
+=== TECH-2025-0107 | EU-DPP-EVB-2023-0107 | 2025-06-24 | ENG-102 ===
+Technician log (EU-DPP-EVB-2023-0107): Pack exhibits balanced aging at 73.6% SoH after EV service. BMS connectors intact; 2 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2025-0108 | EU-DPP-EVB-2023-0108 | 2025-06-27 | ENG-106 ===
+Technician log (EU-DPP-EVB-2023-0108): Pack exhibits balanced aging at 73.3% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2025-0109 | EU-DPP-EVB-2023-0109 | 2025-01-09 | ENG-114 ===
+Assessment note (EU-DPP-EVB-2023-0109): Localized capacity drop detected in Module 8 (67.5%). Remaining modules average 88.0% with normal internal resistance. Module 8 replacement is economically viable for EV reuse.
+
+=== TECH-2025-0110 | EU-DPP-EVB-2023-0110 | 2025-03-04 | ENG-117 ===
+End-of-life inspection (EU-DPP-EVB-2023-0110): Severe capacity loss across pack (SoH 48.7%, weakest module #1 at 44.1%). Elevated internal resistance and 5 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2025-0111 | EU-DPP-EVB-2023-0111 | 2025-02-12 | ENG-113 ===
+Safety assessment (EU-DPP-EVB-2023-0111): Pack degraded to 49.5% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2025-0112 | EU-DPP-EVB-2023-0112 | 2025-03-11 | ENG-117 ===
+Technician log (EU-DPP-EVB-2023-0112): Pack exhibits balanced aging at 70.7% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2025-0113 | EU-DPP-EVB-2023-0113 | 2025-05-10 | ENG-115 ===
+End-of-life inspection (EU-DPP-EVB-2023-0113): Severe capacity loss across pack (SoH 58.4%, weakest module #4 at 55.4%). Elevated internal resistance and 6 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2025-0114 | EU-DPP-EVB-2023-0114 | 2025-09-26 | ENG-120 ===
+Safety assessment (EU-DPP-EVB-2023-0114): Pack degraded to 51.4% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2025-0115 | EU-DPP-EVB-2023-0115 | 2025-08-18 | ENG-104 ===
+Safety assessment (EU-DPP-EVB-2023-0115): Pack degraded to 59.5% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2024-0116 | EU-DPP-EVB-2023-0116 | 2024-07-10 | ENG-103 ===
+Assessment note (EU-DPP-EVB-2023-0116): Localized capacity drop detected in Module 2 (70.7%). Remaining modules average 88.4% with normal internal resistance. Module 2 replacement is economically viable for EV reuse.
+
+=== TECH-2025-0117 | EU-DPP-EVB-2023-0117 | 2025-09-11 | ENG-108 ===
+Safety assessment (EU-DPP-EVB-2023-0117): Pack degraded to 50.9% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2025-0118 | EU-DPP-EVB-2023-0118 | 2025-04-09 | ENG-116 ===
+Technician log (EU-DPP-EVB-2023-0118): Pack exhibits balanced aging at 74.8% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2025-0119 | EU-DPP-EVB-2023-0119 | 2025-03-24 | ENG-128 ===
+End-of-life inspection (EU-DPP-EVB-2023-0119): Severe capacity loss across pack (SoH 57.5%, weakest module #8 at 54.1%). Elevated internal resistance and 5 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2026-0120 | EU-DPP-EVB-2023-0120 | 2026-01-11 | ENG-117 ===
+End-of-life inspection (EU-DPP-EVB-2023-0120): Severe capacity loss across pack (SoH 50.3%, weakest module #2 at 45.9%). Elevated internal resistance and 3 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2025-0121 | EU-DPP-EVB-2023-0121 | 2025-03-15 | ENG-119 ===
+Assessment note (EU-DPP-EVB-2023-0121): Localized capacity drop detected in Module 1 (58.4%). Remaining modules average 89.5% with normal internal resistance. Module 1 replacement is economically viable for EV reuse.
+
+=== TECH-2026-0122 | EU-DPP-EVB-2023-0122 | 2026-02-07 | ENG-109 ===
+Technician log (EU-DPP-EVB-2023-0122): Pack exhibits balanced aging at 70.0% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2026-0123 | EU-DPP-EVB-2023-0123 | 2026-02-11 | ENG-105 ===
+Safety assessment (EU-DPP-EVB-2023-0123): Pack degraded to 60.8% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2025-0124 | EU-DPP-EVB-2023-0124 | 2025-08-09 | ENG-108 ===
+Technician log (EU-DPP-EVB-2023-0124): Pack exhibits balanced aging at 73.5% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2025-0125 | EU-DPP-EVB-2023-0125 | 2025-08-16 | ENG-101 ===
+Safety assessment (EU-DPP-EVB-2023-0125): Pack degraded to 54.3% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2025-0126 | EU-DPP-EVB-2023-0126 | 2025-03-07 | ENG-103 ===
+Inspection for EU-DPP-EVB-2023-0126: Several battery modules show signs of degradation, concentrated heavily in Module 4 (SoH 66.5% vs. 88.7% across other modules). Cooling plate paste near slot 4 appears uneven. Module 4 may need replacement before the battery can be reused.
+
+=== TECH-2024-0127 | EU-DPP-EVB-2023-0127 | 2024-09-15 | ENG-120 ===
+Inspection for EU-DPP-EVB-2023-0127: Several battery modules show signs of degradation, concentrated heavily in Module 4 (SoH 69.4% vs. 91.8% across other modules). Cooling plate paste near slot 4 appears uneven. Module 4 may need replacement before the battery can be reused.
+
+=== TECH-2026-0128 | EU-DPP-EVB-2023-0128 | 2026-01-12 | ENG-105 ===
+Technician log (EU-DPP-EVB-2023-0128): Pack exhibits balanced aging at 76.9% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2025-0129 | EU-DPP-EVB-2023-0129 | 2025-08-10 | ENG-116 ===
+End-of-life inspection (EU-DPP-EVB-2023-0129): Severe capacity loss across pack (SoH 51.0%, weakest module #4 at 48.1%). Elevated internal resistance and 3 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2026-0130 | EU-DPP-EVB-2023-0130 | 2026-03-02 | ENG-107 ===
+Safety assessment (EU-DPP-EVB-2023-0130): Pack degraded to 57.1% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2024-0131 | EU-DPP-EVB-2023-0131 | 2024-12-28 | ENG-125 ===
+Diagnostic bay report (EU-DPP-EVB-2023-0131): Pack SoH reads 76.8%, dragged down by isolated cell imbalance in Module 4 (70.5%). Remaining 7 modules are healthy (avg 86.4%). Recommend swapping Module 4 and returning pack to EV service.
+
+=== TECH-2025-0132 | EU-DPP-EVB-2023-0132 | 2025-04-01 | ENG-125 ===
+End-of-life inspection (EU-DPP-EVB-2023-0132): Severe capacity loss across pack (SoH 50.7%, weakest module #8 at 48.1%). Elevated internal resistance and 3 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2025-0133 | EU-DPP-EVB-2023-0133 | 2025-09-21 | ENG-126 ===
+Technician log (EU-DPP-EVB-2023-0133): Pack exhibits balanced aging at 77.4% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2026-0134 | EU-DPP-EVB-2023-0134 | 2026-02-08 | ENG-124 ===
+Technician log (EU-DPP-EVB-2023-0134): Pack exhibits balanced aging at 70.7% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2025-0135 | EU-DPP-EVB-2023-0135 | 2025-06-08 | ENG-122 ===
+Intake evaluation for EU-DPP-EVB-2023-0135: Uniform capacity fade across all 8 modules (pack SoH 72.7%, lowest module 70.2%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2025-0136 | EU-DPP-EVB-2023-0136 | 2025-06-15 | ENG-111 ===
+Technician log (EU-DPP-EVB-2023-0136): Pack exhibits balanced aging at 76.6% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2025-0137 | EU-DPP-EVB-2023-0137 | 2025-06-19 | ENG-114 ===
+Safety assessment (EU-DPP-EVB-2023-0137): Pack degraded to 47.8% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2025-0138 | EU-DPP-EVB-2023-0138 | 2025-05-03 | ENG-121 ===
+Intake evaluation for EU-DPP-EVB-2023-0138: Uniform capacity fade across all 8 modules (pack SoH 77.7%, lowest module 76.4%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2024-0139 | EU-DPP-EVB-2023-0139 | 2024-07-11 | ENG-101 ===
+Assessment note (EU-DPP-EVB-2023-0139): Localized capacity drop detected in Module 3 (63.1%). Remaining modules average 92.3% with normal internal resistance. Module 3 replacement is economically viable for EV reuse.
+
+=== TECH-2025-0140 | EU-DPP-EVB-2023-0140 | 2025-08-22 | ENG-125 ===
+Technician log (EU-DPP-EVB-2023-0140): Pack exhibits balanced aging at 72.7% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2025-0141 | EU-DPP-EVB-2023-0141 | 2025-08-30 | ENG-112 ===
+Safety assessment (EU-DPP-EVB-2023-0141): Pack degraded to 51.9% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2025-0142 | EU-DPP-EVB-2023-0142 | 2025-10-16 | ENG-113 ===
+Technician log (EU-DPP-EVB-2023-0142): Pack exhibits balanced aging at 69.6% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2026-0143 | EU-DPP-EVB-2023-0143 | 2026-04-02 | ENG-128 ===
+End-of-life inspection (EU-DPP-EVB-2023-0143): Severe capacity loss across pack (SoH 57.7%, weakest module #4 at 52.7%). Elevated internal resistance and 8 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2025-0144 | EU-DPP-EVB-2023-0144 | 2025-11-13 | ENG-107 ===
+Technician log (EU-DPP-EVB-2023-0144): Pack exhibits balanced aging at 76.7% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2025-0147 | EU-DPP-EVB-2023-0147 | 2025-06-28 | ENG-104 ===
+Intake evaluation for EU-DPP-EVB-2023-0147: Uniform capacity fade across all 8 modules (pack SoH 71.0%, lowest module 69.2%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2025-0149 | EU-DPP-EVB-2023-0149 | 2025-10-06 | ENG-122 ===
+Technician log (EU-DPP-EVB-2023-0149): Pack exhibits balanced aging at 69.6% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2025-0150 | EU-DPP-EVB-2023-0150 | 2025-09-08 | ENG-108 ===
+Technician log (EU-DPP-EVB-2023-0150): Pack exhibits balanced aging at 72.1% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2026-0151 | EU-DPP-EVB-2023-0151 | 2026-04-03 | ENG-102 ===
+Safety assessment (EU-DPP-EVB-2023-0151): Pack degraded to 53.8% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2026-0152 | EU-DPP-EVB-2023-0152 | 2026-03-04 | ENG-121 ===
+Safety assessment (EU-DPP-EVB-2023-0152): Pack degraded to 52.5% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2025-0153 | EU-DPP-EVB-2023-0153 | 2025-04-05 | ENG-109 ===
+Diagnostic bay report (EU-DPP-EVB-2023-0153): Pack SoH reads 76.2%, dragged down by isolated cell imbalance in Module 4 (67.9%). Remaining 7 modules are healthy (avg 89.0%). Recommend swapping Module 4 and returning pack to EV service.
+
+=== TECH-2025-0156 | EU-DPP-EVB-2023-0156 | 2025-09-10 | ENG-118 ===
+Technician log (EU-DPP-EVB-2023-0156): Pack exhibits balanced aging at 71.3% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2025-0158 | EU-DPP-EVB-2023-0158 | 2025-05-31 | ENG-107 ===
+Technician log (EU-DPP-EVB-2023-0158): Pack exhibits balanced aging at 69.7% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2025-0159 | EU-DPP-EVB-2023-0159 | 2025-10-02 | ENG-103 ===
+Technician log (EU-DPP-EVB-2023-0159): Pack exhibits balanced aging at 74.3% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2025-0160 | EU-DPP-EVB-2023-0160 | 2025-10-30 | ENG-109 ===
+End-of-life inspection (EU-DPP-EVB-2023-0160): Severe capacity loss across pack (SoH 57.7%, weakest module #2 at 53.4%). Elevated internal resistance and 6 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2026-0161 | EU-DPP-EVB-2023-0161 | 2026-03-18 | ENG-111 ===
+End-of-life inspection (EU-DPP-EVB-2023-0161): Severe capacity loss across pack (SoH 60.9%, weakest module #6 at 57.3%). Elevated internal resistance and 3 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2025-0162 | EU-DPP-EVB-2023-0162 | 2025-03-05 | ENG-113 ===
+Intake evaluation for EU-DPP-EVB-2023-0162: Uniform capacity fade across all 8 modules (pack SoH 74.6%, lowest module 73.0%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2025-0164 | EU-DPP-EVB-2023-0164 | 2025-05-28 | ENG-120 ===
+End-of-life inspection (EU-DPP-EVB-2023-0164): Severe capacity loss across pack (SoH 56.8%, weakest module #6 at 52.5%). Elevated internal resistance and 4 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2025-0165 | EU-DPP-EVB-2023-0165 | 2025-05-07 | ENG-106 ===
+Assessment note (EU-DPP-EVB-2023-0165): Localized capacity drop detected in Module 8 (68.2%). Remaining modules average 91.5% with normal internal resistance. Module 8 replacement is economically viable for EV reuse.
+
+=== TECH-2025-0166 | EU-DPP-EVB-2023-0166 | 2025-06-28 | ENG-119 ===
+End-of-life inspection (EU-DPP-EVB-2023-0166): Severe capacity loss across pack (SoH 52.6%, weakest module #6 at 47.7%). Elevated internal resistance and 4 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2025-0167 | EU-DPP-EVB-2023-0167 | 2025-12-10 | ENG-120 ===
+Intake evaluation for EU-DPP-EVB-2023-0167: Uniform capacity fade across all 8 modules (pack SoH 76.3%, lowest module 74.8%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2026-0168 | EU-DPP-EVB-2023-0168 | 2026-02-22 | ENG-104 ===
+End-of-life inspection (EU-DPP-EVB-2023-0168): Severe capacity loss across pack (SoH 60.1%, weakest module #7 at 56.6%). Elevated internal resistance and 5 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2026-0169 | EU-DPP-EVB-2023-0169 | 2026-01-09 | ENG-107 ===
+End-of-life inspection (EU-DPP-EVB-2023-0169): Severe capacity loss across pack (SoH 56.1%, weakest module #2 at 53.5%). Elevated internal resistance and 3 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2025-0170 | EU-DPP-EVB-2023-0170 | 2025-11-10 | ENG-118 ===
+Intake evaluation for EU-DPP-EVB-2023-0170: Uniform capacity fade across all 8 modules (pack SoH 77.5%, lowest module 75.0%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2025-0171 | EU-DPP-EVB-2023-0171 | 2025-10-10 | ENG-128 ===
+End-of-life inspection (EU-DPP-EVB-2023-0171): Severe capacity loss across pack (SoH 49.0%, weakest module #5 at 44.0%). Elevated internal resistance and 5 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2025-0173 | EU-DPP-EVB-2023-0173 | 2025-12-16 | ENG-109 ===
+Safety assessment (EU-DPP-EVB-2023-0173): Pack degraded to 58.1% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2025-0174 | EU-DPP-EVB-2023-0174 | 2025-11-07 | ENG-120 ===
+Intake evaluation for EU-DPP-EVB-2023-0174: Uniform capacity fade across all 8 modules (pack SoH 70.6%, lowest module 69.0%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2025-0175 | EU-DPP-EVB-2023-0175 | 2025-06-06 | ENG-128 ===
+End-of-life inspection (EU-DPP-EVB-2023-0175): Severe capacity loss across pack (SoH 59.7%, weakest module #4 at 57.8%). Elevated internal resistance and 4 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2025-0176 | EU-DPP-EVB-2023-0176 | 2025-08-17 | ENG-106 ===
+Safety assessment (EU-DPP-EVB-2023-0176): Pack degraded to 59.5% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2025-0177 | EU-DPP-EVB-2023-0177 | 2025-12-15 | ENG-105 ===
+Intake evaluation for EU-DPP-EVB-2023-0177: Uniform capacity fade across all 8 modules (pack SoH 72.3%, lowest module 71.2%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2025-0178 | EU-DPP-EVB-2023-0178 | 2025-07-06 | ENG-111 ===
+Intake evaluation for EU-DPP-EVB-2023-0178: Uniform capacity fade across all 8 modules (pack SoH 71.3%, lowest module 69.9%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2025-0179 | EU-DPP-EVB-2023-0179 | 2025-01-17 | ENG-122 ===
+Inspection for EU-DPP-EVB-2023-0179: Several battery modules show signs of degradation, concentrated heavily in Module 4 (SoH 68.4% vs. 91.6% across other modules). Cooling plate paste near slot 4 appears uneven. Module 4 may need replacement before the battery can be reused.
+
+=== TECH-2025-0180 | EU-DPP-EVB-2023-0180 | 2025-09-14 | ENG-122 ===
+Intake evaluation for EU-DPP-EVB-2023-0180: Uniform capacity fade across all 8 modules (pack SoH 70.4%, lowest module 69.0%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2025-0181 | EU-DPP-EVB-2023-0181 | 2025-06-16 | ENG-120 ===
+Technician log (EU-DPP-EVB-2023-0181): Pack exhibits balanced aging at 72.9% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2025-0182 | EU-DPP-EVB-2023-0182 | 2025-12-04 | ENG-120 ===
+End-of-life inspection (EU-DPP-EVB-2023-0182): Severe capacity loss across pack (SoH 60.8%, weakest module #7 at 56.9%). Elevated internal resistance and 5 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2024-0184 | EU-DPP-EVB-2023-0184 | 2024-11-08 | ENG-107 ===
+Diagnostic bay report (EU-DPP-EVB-2023-0184): Pack SoH reads 71.6%, dragged down by isolated cell imbalance in Module 4 (59.1%). Remaining 7 modules are healthy (avg 91.0%). Recommend swapping Module 4 and returning pack to EV service.
+
+=== TECH-2025-0185 | EU-DPP-EVB-2023-0185 | 2025-04-11 | ENG-106 ===
+Diagnostic bay report (EU-DPP-EVB-2023-0185): Pack SoH reads 73.1%, dragged down by isolated cell imbalance in Module 4 (62.1%). Remaining 7 modules are healthy (avg 90.0%). Recommend swapping Module 4 and returning pack to EV service.
+
+=== TECH-2025-0186 | EU-DPP-EVB-2023-0186 | 2025-12-03 | ENG-119 ===
+Intake evaluation for EU-DPP-EVB-2023-0186: Uniform capacity fade across all 8 modules (pack SoH 74.7%, lowest module 72.6%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2025-0188 | EU-DPP-EVB-2023-0188 | 2025-11-02 | ENG-128 ===
+Intake evaluation for EU-DPP-EVB-2023-0188: Uniform capacity fade across all 8 modules (pack SoH 68.9%, lowest module 67.0%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2025-0190 | EU-DPP-EVB-2023-0190 | 2025-11-20 | ENG-108 ===
+Technician log (EU-DPP-EVB-2023-0190): Pack exhibits balanced aging at 70.7% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2026-0191 | EU-DPP-EVB-2023-0191 | 2026-03-01 | ENG-118 ===
+Intake evaluation for EU-DPP-EVB-2023-0191: Uniform capacity fade across all 8 modules (pack SoH 71.8%, lowest module 70.2%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2025-0194 | EU-DPP-EVB-2023-0194 | 2025-06-03 | ENG-118 ===
+Intake evaluation for EU-DPP-EVB-2023-0194: Uniform capacity fade across all 8 modules (pack SoH 71.7%, lowest module 69.0%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2026-0196 | EU-DPP-EVB-2023-0196 | 2026-01-17 | ENG-120 ===
+Technician log (EU-DPP-EVB-2023-0196): Pack exhibits balanced aging at 70.4% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2025-0197 | EU-DPP-EVB-2023-0197 | 2025-05-30 | ENG-113 ===
+Technician log (EU-DPP-EVB-2023-0197): Pack exhibits balanced aging at 69.9% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2026-0198 | EU-DPP-EVB-2023-0198 | 2026-02-08 | ENG-103 ===
+Technician log (EU-DPP-EVB-2023-0198): Pack exhibits balanced aging at 69.5% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2024-0202 | EU-DPP-EVB-2023-0202 | 2024-12-31 | ENG-101 ===
+Diagnostic bay report (EU-DPP-EVB-2023-0202): Pack SoH reads 75.5%, dragged down by isolated cell imbalance in Module 4 (66.0%). Remaining 7 modules are healthy (avg 90.0%). Recommend swapping Module 4 and returning pack to EV service.
+
+=== TECH-2025-0203 | EU-DPP-EVB-2023-0203 | 2025-02-14 | ENG-115 ===
+Assessment note (EU-DPP-EVB-2023-0203): Localized capacity drop detected in Module 5 (61.1%). Remaining modules average 89.2% with normal internal resistance. Module 5 replacement is economically viable for EV reuse.
+
+=== TECH-2026-0205 | EU-DPP-EVB-2023-0205 | 2026-03-10 | ENG-128 ===
+Intake evaluation for EU-DPP-EVB-2023-0205: Uniform capacity fade across all 8 modules (pack SoH 76.4%, lowest module 74.8%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2025-0206 | EU-DPP-EVB-2023-0206 | 2025-07-30 | ENG-110 ===
+Technician log (EU-DPP-EVB-2023-0206): Pack exhibits balanced aging at 75.3% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2025-0207 | EU-DPP-EVB-2023-0207 | 2025-09-16 | ENG-121 ===
+Diagnostic bay report (EU-DPP-EVB-2023-0207): Pack SoH reads 74.4%, dragged down by isolated cell imbalance in Module 4 (67.1%). Remaining 7 modules are healthy (avg 85.7%). Recommend swapping Module 4 and returning pack to EV service.
+
+=== TECH-2025-0210 | EU-DPP-EVB-2023-0210 | 2025-05-25 | ENG-119 ===
+Diagnostic bay report (EU-DPP-EVB-2023-0210): Pack SoH reads 75.4%, dragged down by isolated cell imbalance in Module 4 (67.1%). Remaining 7 modules are healthy (avg 88.3%). Recommend swapping Module 4 and returning pack to EV service.
+
+=== TECH-2025-0215 | EU-DPP-EVB-2023-0215 | 2025-07-11 | ENG-116 ===
+Safety assessment (EU-DPP-EVB-2023-0215): Pack degraded to 58.8% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2025-0216 | EU-DPP-EVB-2023-0216 | 2025-08-06 | ENG-113 ===
+Inspection for EU-DPP-EVB-2023-0216: Several battery modules show signs of degradation, concentrated heavily in Module 4 (SoH 66.5% vs. 90.2% across other modules). Cooling plate paste near slot 4 appears uneven. Module 4 may need replacement before the battery can be reused.
+
+=== TECH-2025-0217 | EU-DPP-EVB-2023-0217 | 2025-01-17 | ENG-105 ===
+Inspection for EU-DPP-EVB-2023-0217: Several battery modules show signs of degradation, concentrated heavily in Module 4 (SoH 60.5% vs. 89.3% across other modules). Cooling plate paste near slot 4 appears uneven. Module 4 may need replacement before the battery can be reused.
+
+=== TECH-2025-0223 | EU-DPP-EVB-2023-0223 | 2025-07-21 | ENG-119 ===
+Intake evaluation for EU-DPP-EVB-2023-0223: Uniform capacity fade across all 8 modules (pack SoH 69.2%, lowest module 67.9%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2026-0224 | EU-DPP-EVB-2023-0224 | 2026-04-05 | ENG-117 ===
+Technician log (EU-DPP-EVB-2023-0224): Pack exhibits balanced aging at 77.6% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2025-0225 | EU-DPP-EVB-2023-0225 | 2025-02-27 | ENG-119 ===
+Diagnostic bay report (EU-DPP-EVB-2023-0225): Pack SoH reads 69.6%, dragged down by isolated cell imbalance in Module 4 (59.0%). Remaining 7 modules are healthy (avg 86.0%). Recommend swapping Module 4 and returning pack to EV service.
+
+=== TECH-2026-0226 | EU-DPP-EVB-2023-0226 | 2026-03-03 | ENG-121 ===
+Safety assessment (EU-DPP-EVB-2023-0226): Pack degraded to 58.7% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2025-0228 | EU-DPP-EVB-2023-0228 | 2025-10-13 | ENG-114 ===
+Intake evaluation for EU-DPP-EVB-2023-0228: Uniform capacity fade across all 8 modules (pack SoH 73.2%, lowest module 70.5%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2025-0230 | EU-DPP-EVB-2023-0230 | 2025-10-25 | ENG-108 ===
+Intake evaluation for EU-DPP-EVB-2023-0230: Uniform capacity fade across all 8 modules (pack SoH 75.6%, lowest module 74.3%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2025-0232 | EU-DPP-EVB-2023-0232 | 2025-08-19 | ENG-118 ===
+Assessment note (EU-DPP-EVB-2023-0232): Localized capacity drop detected in Module 7 (65.5%). Remaining modules average 92.8% with normal internal resistance. Module 7 replacement is economically viable for EV reuse.
+
+=== TECH-2025-0233 | EU-DPP-EVB-2023-0233 | 2025-12-20 | ENG-116 ===
+Intake evaluation for EU-DPP-EVB-2023-0233: Uniform capacity fade across all 8 modules (pack SoH 72.0%, lowest module 71.1%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2025-0234 | EU-DPP-EVB-2023-0234 | 2025-12-12 | ENG-117 ===
+Technician log (EU-DPP-EVB-2023-0234): Pack exhibits balanced aging at 77.5% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2025-0235 | EU-DPP-EVB-2023-0235 | 2025-09-18 | ENG-102 ===
+Technician log (EU-DPP-EVB-2023-0235): Pack exhibits balanced aging at 75.5% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2026-0237 | EU-DPP-EVB-2023-0237 | 2026-01-22 | ENG-123 ===
+Intake evaluation for EU-DPP-EVB-2023-0237: Uniform capacity fade across all 8 modules (pack SoH 70.3%, lowest module 68.8%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2025-0239 | EU-DPP-EVB-2023-0239 | 2025-06-11 | ENG-108 ===
+Assessment note (EU-DPP-EVB-2023-0239): Localized capacity drop detected in Module 3 (67.6%). Remaining modules average 88.1% with normal internal resistance. Module 3 replacement is economically viable for EV reuse.
+
+=== TECH-2025-0240 | EU-DPP-EVB-2023-0240 | 2025-04-21 | ENG-105 ===
+Inspection for EU-DPP-EVB-2023-0240: Several battery modules show signs of degradation, concentrated heavily in Module 4 (SoH 59.4% vs. 86.7% across other modules). Cooling plate paste near slot 4 appears uneven. Module 4 may need replacement before the battery can be reused.
+
+=== TECH-2026-0242 | EU-DPP-EVB-2023-0242 | 2026-02-10 | ENG-125 ===
+Technician log (EU-DPP-EVB-2023-0242): Pack exhibits balanced aging at 72.4% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2025-0243 | EU-DPP-EVB-2023-0243 | 2025-10-27 | ENG-109 ===
+Intake evaluation for EU-DPP-EVB-2023-0243: Uniform capacity fade across all 8 modules (pack SoH 72.0%, lowest module 70.6%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2026-0244 | EU-DPP-EVB-2023-0244 | 2026-04-22 | ENG-126 ===
+Technician log (EU-DPP-EVB-2023-0244): Pack exhibits balanced aging at 69.9% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2025-0245 | EU-DPP-EVB-2023-0245 | 2025-03-04 | ENG-114 ===
+Diagnostic bay report (EU-DPP-EVB-2023-0245): Pack SoH reads 70.5%, dragged down by isolated cell imbalance in Module 4 (58.5%). Remaining 7 modules are healthy (avg 89.1%). Recommend swapping Module 4 and returning pack to EV service.
+
+=== TECH-2025-0247 | EU-DPP-EVB-2023-0247 | 2025-08-20 | ENG-117 ===
+Intake evaluation for EU-DPP-EVB-2023-0247: Uniform capacity fade across all 8 modules (pack SoH 70.1%, lowest module 68.8%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2025-0248 | EU-DPP-EVB-2023-0248 | 2025-05-14 | ENG-124 ===
+Assessment note (EU-DPP-EVB-2023-0248): Localized capacity drop detected in Module 8 (68.7%). Remaining modules average 90.9% with normal internal resistance. Module 8 replacement is economically viable for EV reuse.
+
+=== TECH-2025-0249 | EU-DPP-EVB-2023-0249 | 2025-11-14 | ENG-109 ===
+Intake evaluation for EU-DPP-EVB-2023-0249: Uniform capacity fade across all 8 modules (pack SoH 75.7%, lowest module 73.9%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2026-0250 | EU-DPP-EVB-2023-0250 | 2026-07-12 | ENG-115 ===
+End-of-life inspection (EU-DPP-EVB-2023-0250): Severe capacity loss across pack (SoH 61.0%, weakest module #7 at 58.1%). Elevated internal resistance and 4 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2025-0251 | EU-DPP-EVB-2024-0251 | 2025-07-12 | ENG-107 ===
+Inspection for EU-DPP-EVB-2024-0251: Several battery modules show signs of degradation, concentrated heavily in Module 4 (SoH 62.1% vs. 87.5% across other modules). Cooling plate paste near slot 4 appears uneven. Module 4 may need replacement before the battery can be reused.
+
+=== TECH-2025-0253 | EU-DPP-EVB-2024-0253 | 2025-08-11 | ENG-104 ===
+Intake evaluation for EU-DPP-EVB-2024-0253: Uniform capacity fade across all 8 modules (pack SoH 69.8%, lowest module 67.7%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2025-0254 | EU-DPP-EVB-2024-0254 | 2025-09-21 | ENG-116 ===
+Diagnostic bay report (EU-DPP-EVB-2024-0254): Pack SoH reads 70.1%, dragged down by isolated cell imbalance in Module 4 (59.2%). Remaining 7 modules are healthy (avg 86.7%). Recommend swapping Module 4 and returning pack to EV service.
+
+=== TECH-2025-0256 | EU-DPP-EVB-2024-0256 | 2025-04-06 | ENG-122 ===
+Diagnostic bay report (EU-DPP-EVB-2024-0256): Pack SoH reads 75.6%, dragged down by isolated cell imbalance in Module 4 (65.3%). Remaining 7 modules are healthy (avg 91.4%). Recommend swapping Module 4 and returning pack to EV service.
+
+=== TECH-2025-0257 | EU-DPP-EVB-2024-0257 | 2025-10-11 | ENG-104 ===
+Intake evaluation for EU-DPP-EVB-2024-0257: Uniform capacity fade across all 8 modules (pack SoH 74.4%, lowest module 72.3%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2026-0258 | EU-DPP-EVB-2024-0258 | 2026-03-22 | ENG-110 ===
+Intake evaluation for EU-DPP-EVB-2024-0258: Uniform capacity fade across all 8 modules (pack SoH 70.7%, lowest module 69.1%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2026-0260 | EU-DPP-EVB-2024-0260 | 2026-05-24 | ENG-117 ===
+Technician log (EU-DPP-EVB-2024-0260): Pack exhibits balanced aging at 70.6% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2025-0261 | EU-DPP-EVB-2024-0261 | 2025-11-20 | ENG-120 ===
+Technician log (EU-DPP-EVB-2024-0261): Pack exhibits balanced aging at 72.3% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2026-0262 | EU-DPP-EVB-2024-0262 | 2026-08-21 | ENG-118 ===
+Technician log (EU-DPP-EVB-2024-0262): Pack exhibits balanced aging at 74.8% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2026-0264 | EU-DPP-EVB-2024-0264 | 2026-08-01 | ENG-115 ===
+Intake evaluation for EU-DPP-EVB-2024-0264: Uniform capacity fade across all 8 modules (pack SoH 74.2%, lowest module 71.2%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2026-0266 | EU-DPP-EVB-2024-0266 | 2026-03-07 | ENG-104 ===
+Intake evaluation for EU-DPP-EVB-2024-0266: Uniform capacity fade across all 8 modules (pack SoH 70.0%, lowest module 67.7%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2025-0271 | EU-DPP-EVB-2024-0271 | 2025-06-27 | ENG-115 ===
+Technician log (EU-DPP-EVB-2024-0271): Pack exhibits balanced aging at 72.8% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2026-0274 | EU-DPP-EVB-2024-0274 | 2026-01-24 | ENG-101 ===
+Intake evaluation for EU-DPP-EVB-2024-0274: Uniform capacity fade across all 8 modules (pack SoH 74.5%, lowest module 72.6%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2025-0275 | EU-DPP-EVB-2024-0275 | 2025-09-17 | ENG-108 ===
+Assessment note (EU-DPP-EVB-2024-0275): Localized capacity drop detected in Module 5 (66.9%). Remaining modules average 86.6% with normal internal resistance. Module 5 replacement is economically viable for EV reuse.
+
+=== TECH-2026-0276 | EU-DPP-EVB-2024-0276 | 2026-01-17 | ENG-127 ===
+Technician log (EU-DPP-EVB-2024-0276): Pack exhibits balanced aging at 75.4% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2025-0277 | EU-DPP-EVB-2024-0277 | 2025-05-12 | ENG-108 ===
+Diagnostic bay report (EU-DPP-EVB-2024-0277): Pack SoH reads 75.4%, dragged down by isolated cell imbalance in Module 4 (66.8%). Remaining 7 modules are healthy (avg 88.6%). Recommend swapping Module 4 and returning pack to EV service.
+
+=== TECH-2025-0278 | EU-DPP-EVB-2024-0278 | 2025-09-29 | ENG-119 ===
+Diagnostic bay report (EU-DPP-EVB-2024-0278): Pack SoH reads 78.2%, dragged down by isolated cell imbalance in Module 4 (68.8%). Remaining 7 modules are healthy (avg 92.6%). Recommend swapping Module 4 and returning pack to EV service.
+
+=== TECH-2025-0279 | EU-DPP-EVB-2024-0279 | 2025-12-28 | ENG-108 ===
+Intake evaluation for EU-DPP-EVB-2024-0279: Uniform capacity fade across all 8 modules (pack SoH 72.6%, lowest module 69.9%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2025-0281 | EU-DPP-EVB-2024-0281 | 2025-10-15 | ENG-125 ===
+Diagnostic bay report (EU-DPP-EVB-2024-0281): Pack SoH reads 73.1%, dragged down by isolated cell imbalance in Module 4 (61.8%). Remaining 7 modules are healthy (avg 90.5%). Recommend swapping Module 4 and returning pack to EV service.
+
+=== TECH-2026-0282 | EU-DPP-EVB-2024-0282 | 2026-09-19 | ENG-118 ===
+Assessment note (EU-DPP-EVB-2024-0282): Localized capacity drop detected in Module 8 (71.0%). Remaining modules average 89.4% with normal internal resistance. Module 8 replacement is economically viable for EV reuse.
+
+=== TECH-2026-0283 | EU-DPP-EVB-2024-0283 | 2026-02-26 | ENG-117 ===
+Technician log (EU-DPP-EVB-2024-0283): Pack exhibits balanced aging at 74.9% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2026-0285 | EU-DPP-EVB-2024-0285 | 2026-08-16 | ENG-117 ===
+Intake evaluation for EU-DPP-EVB-2024-0285: Uniform capacity fade across all 8 modules (pack SoH 76.4%, lowest module 74.5%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2025-0287 | EU-DPP-EVB-2024-0287 | 2025-12-19 | ENG-101 ===
+Inspection for EU-DPP-EVB-2024-0287: Several battery modules show signs of degradation, concentrated heavily in Module 4 (SoH 58.2% vs. 91.1% across other modules). Cooling plate paste near slot 4 appears uneven. Module 4 may need replacement before the battery can be reused.
+
+=== TECH-2025-0291 | EU-DPP-EVB-2024-0291 | 2025-11-17 | ENG-118 ===
+Technician log (EU-DPP-EVB-2024-0291): Pack exhibits balanced aging at 74.8% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2026-0292 | EU-DPP-EVB-2024-0292 | 2026-07-05 | ENG-126 ===
+Technician log (EU-DPP-EVB-2024-0292): Pack exhibits balanced aging at 74.3% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2025-0294 | EU-DPP-EVB-2024-0294 | 2025-11-23 | ENG-107 ===
+Technician log (EU-DPP-EVB-2024-0294): Pack exhibits balanced aging at 73.5% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2026-0295 | EU-DPP-EVB-2024-0295 | 2026-06-14 | ENG-126 ===
+Intake evaluation for EU-DPP-EVB-2024-0295: Uniform capacity fade across all 8 modules (pack SoH 77.5%, lowest module 75.4%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2026-0296 | EU-DPP-EVB-2024-0296 | 2026-04-05 | ENG-108 ===
+Intake evaluation for EU-DPP-EVB-2024-0296: Uniform capacity fade across all 8 modules (pack SoH 77.3%, lowest module 75.0%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2025-0298 | EU-DPP-EVB-2024-0298 | 2025-10-16 | ENG-121 ===
+Assessment note (EU-DPP-EVB-2024-0298): Localized capacity drop detected in Module 6 (62.2%). Remaining modules average 89.9% with normal internal resistance. Module 6 replacement is economically viable for EV reuse.
+
+=== TECH-2025-0300 | EU-DPP-EVB-2024-0300 | 2025-05-31 | ENG-110 ===
+Diagnostic bay report (EU-DPP-EVB-2024-0300): Pack SoH reads 70.0%, dragged down by isolated cell imbalance in Module 4 (59.0%). Remaining 7 modules are healthy (avg 87.0%). Recommend swapping Module 4 and returning pack to EV service.
+
+=== TECH-2026-0301 | EU-DPP-EVB-2024-0301 | 2026-10-05 | ENG-126 ===
+End-of-life inspection (EU-DPP-EVB-2024-0301): Severe capacity loss across pack (SoH 56.9%, weakest module #3 at 52.2%). Elevated internal resistance and 3 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2025-0302 | EU-DPP-EVB-2024-0302 | 2025-10-22 | ENG-110 ===
+Assessment note (EU-DPP-EVB-2024-0302): Localized capacity drop detected in Module 5 (64.4%). Remaining modules average 87.6% with normal internal resistance. Module 5 replacement is economically viable for EV reuse.
+
+=== TECH-2026-0303 | EU-DPP-EVB-2024-0303 | 2026-09-13 | ENG-126 ===
+Diagnostic bay report (EU-DPP-EVB-2024-0303): Pack SoH reads 75.3%, dragged down by isolated cell imbalance in Module 4 (66.5%). Remaining 7 modules are healthy (avg 88.9%). Recommend swapping Module 4 and returning pack to EV service.
+
+=== TECH-2026-0304 | EU-DPP-EVB-2024-0304 | 2026-01-01 | ENG-118 ===
+Inspection for EU-DPP-EVB-2024-0304: Several battery modules show signs of degradation, concentrated heavily in Module 4 (SoH 71.9% vs. 91.3% across other modules). Cooling plate paste near slot 4 appears uneven. Module 4 may need replacement before the battery can be reused.
+
+=== TECH-2026-0307 | EU-DPP-EVB-2024-0307 | 2026-05-18 | ENG-113 ===
+Technician log (EU-DPP-EVB-2024-0307): Pack exhibits balanced aging at 70.1% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2026-0310 | EU-DPP-EVB-2024-0310 | 2026-01-30 | ENG-106 ===
+Inspection for EU-DPP-EVB-2024-0310: Several battery modules show signs of degradation, concentrated heavily in Module 4 (SoH 71.8% vs. 87.7% across other modules). Cooling plate paste near slot 4 appears uneven. Module 4 may need replacement before the battery can be reused.
+
+=== TECH-2026-0311 | EU-DPP-EVB-2024-0311 | 2026-07-27 | ENG-106 ===
+Intake evaluation for EU-DPP-EVB-2024-0311: Uniform capacity fade across all 8 modules (pack SoH 73.7%, lowest module 72.2%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2026-0312 | EU-DPP-EVB-2024-0312 | 2026-06-12 | ENG-117 ===
+Assessment note (EU-DPP-EVB-2024-0312): Localized capacity drop detected in Module 2 (62.1%). Remaining modules average 90.2% with normal internal resistance. Module 2 replacement is economically viable for EV reuse.
+
+=== TECH-2025-0314 | EU-DPP-EVB-2024-0314 | 2025-11-23 | ENG-106 ===
+Inspection for EU-DPP-EVB-2024-0314: Several battery modules show signs of degradation, concentrated heavily in Module 4 (SoH 58.3% vs. 86.8% across other modules). Cooling plate paste near slot 4 appears uneven. Module 4 may need replacement before the battery can be reused.
+
+=== TECH-2026-0315 | EU-DPP-EVB-2024-0315 | 2026-04-23 | ENG-125 ===
+Assessment note (EU-DPP-EVB-2024-0315): Localized capacity drop detected in Module 3 (69.7%). Remaining modules average 89.1% with normal internal resistance. Module 3 replacement is economically viable for EV reuse.
+
+=== TECH-2025-0319 | EU-DPP-EVB-2024-0319 | 2025-09-22 | ENG-113 ===
+Inspection for EU-DPP-EVB-2024-0319: Several battery modules show signs of degradation, concentrated heavily in Module 4 (SoH 61.8% vs. 85.7% across other modules). Cooling plate paste near slot 4 appears uneven. Module 4 may need replacement before the battery can be reused.
+
+=== TECH-2026-0322 | EU-DPP-EVB-2024-0322 | 2026-03-10 | ENG-117 ===
+Technician log (EU-DPP-EVB-2024-0322): Pack exhibits balanced aging at 70.6% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2025-0324 | EU-DPP-EVB-2024-0324 | 2025-11-11 | ENG-108 ===
+Inspection for EU-DPP-EVB-2024-0324: Several battery modules show signs of degradation, concentrated heavily in Module 4 (SoH 65.5% vs. 91.4% across other modules). Cooling plate paste near slot 4 appears uneven. Module 4 may need replacement before the battery can be reused.
+
+=== TECH-2026-0327 | EU-DPP-EVB-2024-0327 | 2026-03-24 | ENG-127 ===
+Diagnostic bay report (EU-DPP-EVB-2024-0327): Pack SoH reads 74.4%, dragged down by isolated cell imbalance in Module 4 (62.9%). Remaining 7 modules are healthy (avg 92.2%). Recommend swapping Module 4 and returning pack to EV service.
+
+=== TECH-2026-0329 | EU-DPP-EVB-2024-0329 | 2026-06-28 | ENG-117 ===
+Technician log (EU-DPP-EVB-2024-0329): Pack exhibits balanced aging at 78.7% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2025-0332 | EU-DPP-EVB-2024-0332 | 2025-10-28 | ENG-111 ===
+Assessment note (EU-DPP-EVB-2024-0332): Localized capacity drop detected in Module 6 (66.4%). Remaining modules average 86.7% with normal internal resistance. Module 6 replacement is economically viable for EV reuse.
+
+=== TECH-2025-0333 | EU-DPP-EVB-2024-0333 | 2025-08-25 | ENG-117 ===
+Inspection for EU-DPP-EVB-2024-0333: Several battery modules show signs of degradation, concentrated heavily in Module 4 (SoH 64.7% vs. 90.3% across other modules). Cooling plate paste near slot 4 appears uneven. Module 4 may need replacement before the battery can be reused.
+
+=== TECH-2026-0334 | EU-DPP-EVB-2024-0334 | 2026-11-29 | ENG-108 ===
+Intake evaluation for EU-DPP-EVB-2024-0334: Uniform capacity fade across all 8 modules (pack SoH 69.0%, lowest module 67.1%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2026-0336 | EU-DPP-EVB-2024-0336 | 2026-09-24 | ENG-117 ===
+End-of-life inspection (EU-DPP-EVB-2024-0336): Severe capacity loss across pack (SoH 61.5%, weakest module #8 at 57.8%). Elevated internal resistance and 2 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2026-0337 | EU-DPP-EVB-2024-0337 | 2026-01-18 | ENG-127 ===
+Technician log (EU-DPP-EVB-2024-0337): Pack exhibits balanced aging at 77.8% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2026-0338 | EU-DPP-EVB-2024-0338 | 2026-11-27 | ENG-120 ===
+Technician log (EU-DPP-EVB-2024-0338): Pack exhibits balanced aging at 74.8% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2026-0339 | EU-DPP-EVB-2024-0339 | 2026-09-30 | ENG-117 ===
+Intake evaluation for EU-DPP-EVB-2024-0339: Uniform capacity fade across all 8 modules (pack SoH 76.1%, lowest module 74.6%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2026-0342 | EU-DPP-EVB-2024-0342 | 2026-07-17 | ENG-121 ===
+Diagnostic bay report (EU-DPP-EVB-2024-0342): Pack SoH reads 77.1%, dragged down by isolated cell imbalance in Module 4 (71.1%). Remaining 7 modules are healthy (avg 86.5%). Recommend swapping Module 4 and returning pack to EV service.
+
+=== TECH-2025-0344 | EU-DPP-EVB-2024-0344 | 2025-09-07 | ENG-107 ===
+Diagnostic bay report (EU-DPP-EVB-2024-0344): Pack SoH reads 69.8%, dragged down by isolated cell imbalance in Module 4 (58.3%). Remaining 7 modules are healthy (avg 87.5%). Recommend swapping Module 4 and returning pack to EV service.
+
+=== TECH-2026-0345 | EU-DPP-EVB-2024-0345 | 2026-10-29 | ENG-125 ===
+Technician log (EU-DPP-EVB-2024-0345): Pack exhibits balanced aging at 74.1% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2025-0346 | EU-DPP-EVB-2024-0346 | 2025-12-06 | ENG-113 ===
+Diagnostic bay report (EU-DPP-EVB-2024-0346): Pack SoH reads 75.9%, dragged down by isolated cell imbalance in Module 4 (67.2%). Remaining 7 modules are healthy (avg 89.3%). Recommend swapping Module 4 and returning pack to EV service.
+
+=== TECH-2026-0347 | EU-DPP-EVB-2024-0347 | 2026-09-29 | ENG-110 ===
+Technician log (EU-DPP-EVB-2024-0347): Pack exhibits balanced aging at 71.5% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2026-0348 | EU-DPP-EVB-2024-0348 | 2026-07-17 | ENG-116 ===
+Assessment note (EU-DPP-EVB-2024-0348): Localized capacity drop detected in Module 1 (67.0%). Remaining modules average 89.9% with normal internal resistance. Module 1 replacement is economically viable for EV reuse.
+
+=== TECH-2026-0349 | EU-DPP-EVB-2024-0349 | 2026-06-22 | ENG-117 ===
+Inspection for EU-DPP-EVB-2024-0349: Several battery modules show signs of degradation, concentrated heavily in Module 4 (SoH 67.0% vs. 89.5% across other modules). Cooling plate paste near slot 4 appears uneven. Module 4 may need replacement before the battery can be reused.
+
+=== TECH-2025-0350 | EU-DPP-EVB-2024-0350 | 2025-10-22 | ENG-126 ===
+Assessment note (EU-DPP-EVB-2024-0350): Localized capacity drop detected in Module 5 (62.9%). Remaining modules average 89.6% with normal internal resistance. Module 5 replacement is economically viable for EV reuse.
+
+=== TECH-2026-0351 | EU-DPP-EVB-2024-0351 | 2026-11-06 | ENG-111 ===
+Safety assessment (EU-DPP-EVB-2024-0351): Pack degraded to 60.5% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2026-0352 | EU-DPP-EVB-2024-0352 | 2026-09-01 | ENG-125 ===
+Technician log (EU-DPP-EVB-2024-0352): Pack exhibits balanced aging at 76.0% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2026-0353 | EU-DPP-EVB-2024-0353 | 2026-07-06 | ENG-127 ===
+Intake evaluation for EU-DPP-EVB-2024-0353: Uniform capacity fade across all 8 modules (pack SoH 69.2%, lowest module 68.1%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2026-0355 | EU-DPP-EVB-2024-0355 | 2026-12-05 | ENG-126 ===
+Technician log (EU-DPP-EVB-2024-0355): Pack exhibits balanced aging at 77.2% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2026-0358 | EU-DPP-EVB-2024-0358 | 2026-12-05 | ENG-121 ===
+Diagnostic bay report (EU-DPP-EVB-2024-0358): Pack SoH reads 74.6%, dragged down by isolated cell imbalance in Module 4 (63.5%). Remaining 7 modules are healthy (avg 91.8%). Recommend swapping Module 4 and returning pack to EV service.
+
+=== TECH-2025-0359 | EU-DPP-EVB-2024-0359 | 2025-11-15 | ENG-101 ===
+Assessment note (EU-DPP-EVB-2024-0359): Localized capacity drop detected in Module 8 (68.4%). Remaining modules average 89.8% with normal internal resistance. Module 8 replacement is economically viable for EV reuse.
+
+=== TECH-2025-0360 | EU-DPP-EVB-2024-0360 | 2025-10-21 | ENG-114 ===
+Assessment note (EU-DPP-EVB-2024-0360): Localized capacity drop detected in Module 6 (69.7%). Remaining modules average 92.1% with normal internal resistance. Module 6 replacement is economically viable for EV reuse.
+
+=== TECH-2026-0361 | EU-DPP-EVB-2024-0361 | 2026-05-14 | ENG-104 ===
+Technician log (EU-DPP-EVB-2024-0361): Pack exhibits balanced aging at 70.7% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2026-0366 | EU-DPP-EVB-2024-0366 | 2026-07-20 | ENG-124 ===
+Technician log (EU-DPP-EVB-2024-0366): Pack exhibits balanced aging at 75.3% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2026-0367 | EU-DPP-EVB-2024-0367 | 2026-12-05 | ENG-118 ===
+Technician log (EU-DPP-EVB-2024-0367): Pack exhibits balanced aging at 74.0% SoH after EV service. BMS connectors intact; 2 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2026-0368 | EU-DPP-EVB-2024-0368 | 2026-12-05 | ENG-101 ===
+Intake evaluation for EU-DPP-EVB-2024-0368: Uniform capacity fade across all 8 modules (pack SoH 71.8%, lowest module 69.9%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2026-0369 | EU-DPP-EVB-2024-0369 | 2026-09-09 | ENG-125 ===
+Assessment note (EU-DPP-EVB-2024-0369): Localized capacity drop detected in Module 3 (58.8%). Remaining modules average 85.9% with normal internal resistance. Module 3 replacement is economically viable for EV reuse.
+
+=== TECH-2026-0371 | EU-DPP-EVB-2024-0371 | 2026-06-30 | ENG-106 ===
+Intake evaluation for EU-DPP-EVB-2024-0371: Uniform capacity fade across all 8 modules (pack SoH 73.7%, lowest module 71.7%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2026-0373 | EU-DPP-EVB-2024-0373 | 2026-03-04 | ENG-107 ===
+Diagnostic bay report (EU-DPP-EVB-2024-0373): Pack SoH reads 70.6%, dragged down by isolated cell imbalance in Module 4 (59.5%). Remaining 7 modules are healthy (avg 87.7%). Recommend swapping Module 4 and returning pack to EV service.
+
+=== TECH-2026-0374 | EU-DPP-EVB-2024-0374 | 2026-06-21 | ENG-106 ===
+Intake evaluation for EU-DPP-EVB-2024-0374: Uniform capacity fade across all 8 modules (pack SoH 73.9%, lowest module 72.4%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2026-0376 | EU-DPP-EVB-2024-0376 | 2026-10-06 | ENG-124 ===
+Inspection for EU-DPP-EVB-2024-0376: Several battery modules show signs of degradation, concentrated heavily in Module 4 (SoH 60.9% vs. 91.3% across other modules). Cooling plate paste near slot 4 appears uneven. Module 4 may need replacement before the battery can be reused.
+
+=== TECH-2026-0377 | EU-DPP-EVB-2024-0377 | 2026-02-14 | ENG-111 ===
+Diagnostic bay report (EU-DPP-EVB-2024-0377): Pack SoH reads 70.9%, dragged down by isolated cell imbalance in Module 4 (58.8%). Remaining 7 modules are healthy (avg 89.5%). Recommend swapping Module 4 and returning pack to EV service.
+
+=== TECH-2026-0382 | EU-DPP-EVB-2024-0382 | 2026-07-09 | ENG-102 ===
+Inspection for EU-DPP-EVB-2024-0382: Several battery modules show signs of degradation, concentrated heavily in Module 4 (SoH 59.3% vs. 88.7% across other modules). Cooling plate paste near slot 4 appears uneven. Module 4 may need replacement before the battery can be reused.
+
+=== TECH-2026-0384 | EU-DPP-EVB-2024-0384 | 2026-12-05 | ENG-119 ===
+End-of-life inspection (EU-DPP-EVB-2024-0384): Severe capacity loss across pack (SoH 59.8%, weakest module #6 at 56.9%). Elevated internal resistance and 2 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2026-0386 | EU-DPP-EVB-2024-0386 | 2026-12-05 | ENG-108 ===
+Technician log (EU-DPP-EVB-2024-0386): Pack exhibits balanced aging at 71.7% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2026-0387 | EU-DPP-EVB-2024-0387 | 2026-03-24 | ENG-104 ===
+Inspection for EU-DPP-EVB-2024-0387: Several battery modules show signs of degradation, concentrated heavily in Module 4 (SoH 71.3% vs. 87.3% across other modules). Cooling plate paste near slot 4 appears uneven. Module 4 may need replacement before the battery can be reused.
+
+=== TECH-2026-0388 | EU-DPP-EVB-2024-0388 | 2026-06-02 | ENG-111 ===
+Technician log (EU-DPP-EVB-2024-0388): Pack exhibits balanced aging at 69.1% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2026-0389 | EU-DPP-EVB-2024-0389 | 2026-07-27 | ENG-128 ===
+Inspection for EU-DPP-EVB-2024-0389: Several battery modules show signs of degradation, concentrated heavily in Module 4 (SoH 66.2% vs. 92.9% across other modules). Cooling plate paste near slot 4 appears uneven. Module 4 may need replacement before the battery can be reused.
+
+=== TECH-2026-0392 | EU-DPP-EVB-2024-0392 | 2026-11-03 | ENG-106 ===
+Intake evaluation for EU-DPP-EVB-2024-0392: Uniform capacity fade across all 8 modules (pack SoH 73.8%, lowest module 71.3%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2026-0393 | EU-DPP-EVB-2024-0393 | 2026-12-05 | ENG-117 ===
+Intake evaluation for EU-DPP-EVB-2024-0393: Uniform capacity fade across all 8 modules (pack SoH 72.3%, lowest module 70.1%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2026-0395 | EU-DPP-EVB-2024-0395 | 2026-12-05 | ENG-120 ===
+Technician log (EU-DPP-EVB-2024-0395): Pack exhibits balanced aging at 78.0% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2026-0397 | EU-DPP-EVB-2024-0397 | 2026-06-13 | ENG-122 ===
+Inspection for EU-DPP-EVB-2024-0397: Several battery modules show signs of degradation, concentrated heavily in Module 4 (SoH 70.7% vs. 92.7% across other modules). Cooling plate paste near slot 4 appears uneven. Module 4 may need replacement before the battery can be reused.
+
+=== TECH-2026-0399 | EU-DPP-EVB-2024-0399 | 2026-12-05 | ENG-104 ===
+Intake evaluation for EU-DPP-EVB-2024-0399: Uniform capacity fade across all 8 modules (pack SoH 70.3%, lowest module 68.8%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2026-0401 | EU-DPP-EVB-2024-0401 | 2026-12-05 | ENG-119 ===
+Technician log (EU-DPP-EVB-2024-0401): Pack exhibits balanced aging at 72.7% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2026-0403 | EU-DPP-EVB-2024-0403 | 2026-12-05 | ENG-125 ===
+Technician log (EU-DPP-EVB-2024-0403): Pack exhibits balanced aging at 71.8% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2026-0404 | EU-DPP-EVB-2024-0404 | 2026-07-16 | ENG-115 ===
+End-of-life inspection (EU-DPP-EVB-2024-0404): Severe capacity loss across pack (SoH 53.6%, weakest module #8 at 50.4%). Elevated internal resistance and 2 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2026-0406 | EU-DPP-EVB-2024-0406 | 2026-12-05 | ENG-112 ===
+Safety assessment (EU-DPP-EVB-2024-0406): Pack degraded to 52.2% SoH with multiple modules below 65%. Electrolyte aging and casing wear noted. Disassemble for critical raw material recovery (Li, Co, Ni, Mn).
+
+=== TECH-2026-0407 | EU-DPP-EVB-2024-0407 | 2026-12-05 | ENG-111 ===
+End-of-life inspection (EU-DPP-EVB-2024-0407): Severe capacity loss across pack (SoH 58.0%, weakest module #8 at 55.0%). Elevated internal resistance and 5 thermal fault alerts make reuse unsafe. Route directly to hydrometallurgical recycling.
+
+=== TECH-2026-0410 | EU-DPP-EVB-2024-0410 | 2026-11-12 | ENG-128 ===
+Intake evaluation for EU-DPP-EVB-2024-0410: Uniform capacity fade across all 8 modules (pack SoH 72.0%, lowest module 70.0%). No structural swelling or thermal damage observed. Below EV range threshold, suitable for stationary second-life grid or solar storage.
+
+=== TECH-2026-0411 | EU-DPP-EVB-2024-0411 | 2026-12-05 | ENG-120 ===
+Technician log (EU-DPP-EVB-2024-0411): Pack exhibits balanced aging at 78.2% SoH after EV service. BMS connectors intact; 0 minor thermal warnings logged historically. Cleared for second-life stationary application.
+
+=== TECH-2026-0412 | EU-DPP-EVB-2024-0412 | 2026-10-29 | ENG-105 ===
+Assessment note (EU-DPP-EVB-2024-0412): Localized capacity drop detected in Module 6 (67.4%). Remaining modules average 87.9% with normal internal resistance. Module 6 replacement is economically viable for EV reuse.
+

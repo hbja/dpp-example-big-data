@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EV Battery DPP</title>
+  <link rel="stylesheet" href="app/styles.css" />
+</head>
+<body>
+  <div class="app-shell" id="app-shell">
+    <!-- Left Concept Navigation -->
+    <aside class="sidebar" aria-label="Lecture concepts">
+      <div class="sidebar-brand">
+        <h1>EV Battery DPP</h1>
+      </div>
+
+      <nav id="sidebar-nav"></nav>
+
+      <div class="sidebar-footer">
+        <div><span class="kbd">←</span> <span class="kbd">→</span> Switch concept</div>
+        <div style="margin-top:4px;"><span class="kbd">T</span> Toggle Tip &nbsp;•&nbsp; <span class="kbd">S</span> Sidebar</div>
+      </div>
+    </aside>
+
+    <!-- Main Column -->
+    <div class="main-col">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="btn btn-icon" id="btn-sidebar" title="Toggle sidebar (S)">☰</button>
+          <div class="topbar-title-wrap">
+            <h2 class="topbar-title" id="topbar-title">Loading…</h2>
+            <span class="badge badge-slate" id="topbar-slide">Slide 7</span>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <button class="btn btn-sm" id="btn-tip" title="Toggle tip (T)">Tip</button>
+          <button class="btn btn-sm" id="btn-prev">← Prev</button>
+          <button class="btn btn-primary btn-sm" id="btn-next">Next →</button>
+        </div>
+      </header>
+
+      <div class="tip-banner" id="tip-banner" role="note">
+        <span class="tip-label">Tip</span>
+        <span id="tip-text"></span>
+      </div>
+
+      <main class="stage" id="stage"></main>
+    </div>
+  </div>
+
+  <!-- Standalone Dataset Bundle (works over file:// with zero CORS errors) -->
+  <script src="dataset/dpp_bundle.js"></script>
+  <script src="app/charts.js"></script>
+  <script src="app/pages_s1.js"></script>
+  <script src="app/pages_s2.js"></script>
+  <script src="app/pages_s3.js"></script>
+  <script src="app/main.js"></script>
+</body>
+</html>
